@@ -14,3 +14,6 @@ outro:
   sound: outro.wav
   text: "See you next time!"
   fade: 0.6                      # seconds of fade to black at the very end
+chapter:                         # chapter heading cards (`card:` scenes): ep04, ep05
+  duration: 2.5
+  sound: chapter.wav

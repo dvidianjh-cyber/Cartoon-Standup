@@ -7,8 +7,8 @@
 # propped up ([idle, blink]). Art by art/make_ai.py. The ministry has the counter (front) and
 # FORM 27B/6 (form_stack, front) sliding in. The study has the timeline strip across the top
 # (bottom at y 300); each year is its own scene, and the strip slides on to entry i, centred
-# mid-frame at x = 2610 - 300 i, as the scene starts. The chapter card (chapter_stress_test, by
-# art/make_ai.py) is a silent 2.5 s scene with nobody in it.
+# mid-frame at x = 2610 - 300 i, as the scene starts. The chapter heading is a `card:` scene
+# (titles/chapter.wav, 2.5 s from titles.yaml).
 episode: ep04
 title: Why I'm Not Afraid of AI (Part 1)
 display_title: Why I'm Not Afraid of AI (Part 1)
@@ -40,7 +40,7 @@ scenes:
     direction: fair-minded
     pause_after: 0.35
     beats:
-    - {character: james, action: nod, start: 2.2}
+    - {character: james, action: nod, start: 1.4}
   - character: james
     text: Most of us don't just worry about some Terminator robot kicking down the door.
     direction: leaning in
@@ -69,7 +69,7 @@ scenes:
     pause_after: 0.5
     action: still
     beats:
-    - {character: james, action: head_shake, start: 0.6}
+    - {character: james, action: head_shake, start: 0.3}
   - character: james
     text: That's why Terry Gilliam's Brazil is still one of my favourite sci-fi films of all time.
     direction: warm, a fan
@@ -132,7 +132,7 @@ scenes:
     direction: a little nod, sure of it
     pause_after: 0.3
     beats:
-    - {character: james, action: nod, start: 0.3}
+    - {character: james, action: nod, start: 0}
   - character: james
     text: I think real-world technology actually follows the imagination of sci-fi authors. Not the other way around.
     direction: making the case
@@ -188,13 +188,7 @@ scenes:
     direction: landing it
     pause_after: 0.4
 - name: chapter_stress_test
-  backdrop: chapter_stress_test
-  cast:
-    james: {x: 360, y: 1840, scale: 1.6, present: false}
-  lead_in: 0
-  tail: 0
-  lines:
-  - wait: 2.5
+  card: "150 Years of Stress-Testing the Future"
 - name: timeline_in
   backdrop: study
   handheld: {sway: 0.25}
@@ -265,8 +259,8 @@ scenes:
     pause_after: 0.5
     action: still
     beats:
-    - {character: james, action: look, dir: left, start: 0, dur: 1.4}
-    tilt: {angle: -5, start: 0.1, dur: 1.6}
+    - {character: james, action: look, dir: left, start: 0, dur: 1.0}
+    tilt: {angle: -5, start: 0.1, dur: 1.0}
 - name: t1965
   backdrop: study
   handheld: {sway: 0.25}
@@ -424,7 +418,7 @@ scenes:
     direction: certain
     pause_after: 0.3
     beats:
-    - {character: james, action: nod, start: 1.8}
+    - {character: james, action: nod, start: 1.2}
 - name: list_marvin
   backdrop: study
   handheld: {sway: 0.25}
@@ -489,7 +483,7 @@ scenes:
     text: Holly, and Kryten, from Red Dwarf.
     direction: fond, quick-fire
     beats:
-    - {character: james, action: nod, start: 1.0}
+    - {character: james, action: nod, start: 0.8}
 - name: list_skyward
   backdrop: study
   handheld: {sway: 0.25}
