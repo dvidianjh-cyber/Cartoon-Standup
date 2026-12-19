@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4800 250" width="4800" height="250">
+  <!-- The timeline strip: 16 entries, 300 px each; entry i is centred mid-frame at x = 2610 - 300 i. Anchor: bottom centre. Made by art/make_ai.py. -->
+  <polygon points="0.0,20.0 4800.0,20.0 4800.0,230.0 0.0,230.0" fill="#1b2233" opacity="0.88"/>
+  <polygon points="0.0,20.0 4800.0,20.0 4800.0,26.0 0.0,26.0" fill="#f2c230"/>
+  <polygon points="0.0,224.0 4800.0,224.0 4800.0,230.0 0.0,230.0" fill="#f2c230"/>
+  <polygon points="0.0,60.0 4800.0,60.0 4800.0,64.0 0.0,64.0" fill="#56607a"/>
+  <circle cx="150.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="150.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#f2c230" text-anchor="middle">1872</text>
+  <polygon points="104.0,92.0 150.0,102.0 150.0,156.0 104.0,146.0" fill="#f4efdc"/>
+  <polygon points="196.0,92.0 150.0,102.0 150.0,156.0 196.0,146.0" fill="#e4dcc5"/>
+  <polygon points="150.0,126.0 165.3,130.7 157.5,140.2" fill="#8a6a3a"/>
+  <polygon points="150.0,126.0 157.5,140.2 145.3,141.3" fill="#a7824a"/>
+  <polygon points="150.0,126.0 145.3,141.3 135.8,133.5" fill="#8a6a3a"/>
+  <polygon points="150.0,126.0 135.8,133.5 134.7,121.3" fill="#a7824a"/>
+  <polygon points="150.0,126.0 134.7,121.3 142.5,111.8" fill="#8a6a3a"/>
+  <polygon points="150.0,126.0 142.5,111.8 154.7,110.7" fill="#a7824a"/>
+  <polygon points="150.0,126.0 154.7,110.7 164.2,118.5" fill="#8a6a3a"/>
+  <polygon points="150.0,126.0 164.2,118.5 165.3,130.7" fill="#a7824a"/>
+  <circle cx="150.0" cy="126" r="6" fill="#f4efdc"/>
+  <text x="150.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">EREWHON</text>
+  <text x="150.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Samuel Butler</text>
+  <circle cx="450.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="450.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#f2c230" text-anchor="middle">1909</text>
+  <polygon points="416.0,92.0 433.0,92.0 424.5,106.7" fill="#6f8fa8"/>
+  <polygon points="416.0,92.0 424.5,106.7 407.5,106.7" fill="#5d7d96"/>
+  <polygon points="416.0,92.0 407.5,106.7 399.0,92.0" fill="#6f8fa8"/>
+  <polygon points="416.0,92.0 399.0,92.0 407.5,77.3" fill="#5d7d96"/>
+  <polygon points="416.0,92.0 407.5,77.3 424.5,77.3" fill="#6f8fa8"/>
+  <polygon points="416.0,92.0 424.5,77.3 433.0,92.0" fill="#5d7d96"/>
+  <polygon points="450.0,92.0 467.0,92.0 458.5,106.7" fill="#6f8fa8"/>
+  <polygon points="450.0,92.0 458.5,106.7 441.5,106.7" fill="#5d7d96"/>
+  <polygon points="450.0,92.0 441.5,106.7 433.0,92.0" fill="#6f8fa8"/>
+  <polygon points="450.0,92.0 433.0,92.0 441.5,77.3" fill="#5d7d96"/>
+  <polygon points="450.0,92.0 441.5,77.3 458.5,77.3" fill="#6f8fa8"/>
+  <polygon points="450.0,92.0 458.5,77.3 467.0,92.0" fill="#5d7d96"/>
+  <polygon points="484.0,92.0 501.0,92.0 492.5,106.7" fill="#6f8fa8"/>
+  <polygon points="484.0,92.0 492.5,106.7 475.5,106.7" fill="#5d7d96"/>
+  <polygon points="484.0,92.0 475.5,106.7 467.0,92.0" fill="#6f8fa8"/>
+  <polygon points="484.0,92.0 467.0,92.0 475.5,77.3" fill="#5d7d96"/>
+  <polygon points="484.0,92.0 475.5,77.3 492.5,77.3" fill="#6f8fa8"/>
+  <polygon points="484.0,92.0 492.5,77.3 501.0,92.0" fill="#5d7d96"/>
+  <polygon points="433.0,122.0 450.0,122.0 441.5,136.7" fill="#6f8fa8"/>
+  <polygon points="433.0,122.0 441.5,136.7 424.5,136.7" fill="#5d7d96"/>
+  <polygon points="433.0,122.0 424.5,136.7 416.0,122.0" fill="#6f8fa8"/>
+  <polygon points="433.0,122.0 416.0,122.0 424.5,107.3" fill="#5d7d96"/>
+  <polygon points="433.0,122.0 424.5,107.3 441.5,107.3" fill="#6f8fa8"/>
+  <polygon points="433.0,122.0 441.5,107.3 450.0,122.0" fill="#5d7d96"/>
+  <polygon points="467.0,122.0 484.0,122.0 475.5,136.7" fill="#e9a23b"/>
+  <polygon points="467.0,122.0 475.5,136.7 458.5,136.7" fill="#d08a2b"/>
+  <polygon points="467.0,122.0 458.5,136.7 450.0,122.0" fill="#e9a23b"/>
+  <polygon points="467.0,122.0 450.0,122.0 458.5,107.3" fill="#d08a2b"/>
+  <polygon points="467.0,122.0 458.5,107.3 475.5,107.3" fill="#e9a23b"/>
+  <polygon points="467.0,122.0 475.5,107.3 484.0,122.0" fill="#d08a2b"/>
+  <polygon points="416.0,152.0 433.0,152.0 424.5,166.7" fill="#6f8fa8"/>
+  <polygon points="416.0,152.0 424.5,166.7 407.5,166.7" fill="#5d7d96"/>
+  <polygon points="416.0,152.0 407.5,166.7 399.0,152.0" fill="#6f8fa8"/>
+  <polygon points="416.0,152.0 399.0,152.0 407.5,137.3" fill="#5d7d96"/>
+  <polygon points="416.0,152.0 407.5,137.3 424.5,137.3" fill="#6f8fa8"/>
+  <polygon points="416.0,152.0 424.5,137.3 433.0,152.0" fill="#5d7d96"/>
+  <polygon points="450.0,152.0 467.0,152.0 458.5,166.7" fill="#6f8fa8"/>
+  <polygon points="450.0,152.0 458.5,166.7 441.5,166.7" fill="#5d7d96"/>
+  <polygon points="450.0,152.0 441.5,166.7 433.0,152.0" fill="#6f8fa8"/>
+  <polygon points="450.0,152.0 433.0,152.0 441.5,137.3" fill="#5d7d96"/>
+  <polygon points="450.0,152.0 441.5,137.3 458.5,137.3" fill="#6f8fa8"/>
+  <polygon points="450.0,152.0 458.5,137.3 467.0,152.0" fill="#5d7d96"/>
+  <polygon points="484.0,152.0 501.0,152.0 492.5,166.7" fill="#6f8fa8"/>
+  <polygon points="484.0,152.0 492.5,166.7 475.5,166.7" fill="#5d7d96"/>
+  <polygon points="484.0,152.0 475.5,166.7 467.0,152.0" fill="#6f8fa8"/>
+  <polygon points="484.0,152.0 467.0,152.0 475.5,137.3" fill="#5d7d96"/>
+  <polygon points="484.0,152.0 475.5,137.3 492.5,137.3" fill="#6f8fa8"/>
+  <polygon points="484.0,152.0 492.5,137.3 501.0,152.0" fill="#5d7d96"/>
+  <text x="450.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="20" fill="#f7f1e1" text-anchor="middle">THE MACHINE STOPS</text>
+  <text x="450.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">E. M. Forster</text>
+  <polygon points="299.0,80.0 301.0,80.0 301.0,220.0 299.0,220.0" fill="#2d3650"/>
+  <circle cx="750.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="750.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#f2c230" text-anchor="middle">1965</text>
+  <polygon points="700.0,156.0 740.0,118.0 780.0,156.0" fill="#e0a458"/>
+  <polygon points="740.0,156.0 774.0,126.0 802.0,156.0" fill="#c9873f"/>
+  <polygon points="772.0,96.0 785.4,100.1 780.4,107.2" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 780.4,107.2 772.2,110.0" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 772.2,110.0 763.9,107.4" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 763.9,107.4 758.7,100.5" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 758.7,100.5 758.6,91.9" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 758.6,91.9 763.6,84.8" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 763.6,84.8 771.8,82.0" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 771.8,82.0 780.1,84.6" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 780.1,84.6 785.3,91.5" fill="#fff1c1"/>
+  <polygon points="772.0,96.0 785.3,91.5 785.4,100.1" fill="#fff1c1"/>
+  <polygon points="706.0,88.0 728.0,86.0 720.0,108.0" fill="#6b6f76"/>
+  <polygon points="734.0,92.0 748.0,100.0 738.0,110.0" fill="#6b6f76"/>
+  <text x="750.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">DUNE</text>
+  <text x="750.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Frank Herbert</text>
+  <polygon points="599.0,80.0 601.0,80.0 601.0,220.0 599.0,220.0" fill="#2d3650"/>
+  <circle cx="1050.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="1050.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#f2c230" text-anchor="middle">1968</text>
+  <polygon points="1050.0,122.0 1092.0,135.0 1079.9,154.3" fill="#1f1f24"/>
+  <polygon points="1050.0,122.0 1079.9,154.3 1059.8,164.9" fill="#2b2b30"/>
+  <polygon points="1050.0,122.0 1059.8,164.9 1037.0,164.0" fill="#1f1f24"/>
+  <polygon points="1050.0,122.0 1037.0,164.0 1017.7,151.9" fill="#2b2b30"/>
+  <polygon points="1050.0,122.0 1017.7,151.9 1007.1,131.8" fill="#1f1f24"/>
+  <polygon points="1050.0,122.0 1007.1,131.8 1008.0,109.0" fill="#2b2b30"/>
+  <polygon points="1050.0,122.0 1008.0,109.0 1020.1,89.7" fill="#1f1f24"/>
+  <polygon points="1050.0,122.0 1020.1,89.7 1040.2,79.1" fill="#2b2b30"/>
+  <polygon points="1050.0,122.0 1040.2,79.1 1063.0,80.0" fill="#1f1f24"/>
+  <polygon points="1050.0,122.0 1063.0,80.0 1082.3,92.1" fill="#2b2b30"/>
+  <polygon points="1050.0,122.0 1082.3,92.1 1092.9,112.2" fill="#1f1f24"/>
+  <polygon points="1050.0,122.0 1092.9,112.2 1092.0,135.0" fill="#2b2b30"/>
+  <polygon points="1050.0,122.0 1078.7,130.9 1070.4,144.0" fill="#5a0c0c"/>
+  <polygon points="1050.0,122.0 1070.4,144.0 1056.7,151.3" fill="#701010"/>
+  <polygon points="1050.0,122.0 1056.7,151.3 1041.1,150.7" fill="#5a0c0c"/>
+  <polygon points="1050.0,122.0 1041.1,150.7 1028.0,142.4" fill="#701010"/>
+  <polygon points="1050.0,122.0 1028.0,142.4 1020.7,128.7" fill="#5a0c0c"/>
+  <polygon points="1050.0,122.0 1020.7,128.7 1021.3,113.1" fill="#701010"/>
+  <polygon points="1050.0,122.0 1021.3,113.1 1029.6,100.0" fill="#5a0c0c"/>
+  <polygon points="1050.0,122.0 1029.6,100.0 1043.3,92.7" fill="#701010"/>
+  <polygon points="1050.0,122.0 1043.3,92.7 1058.9,93.3" fill="#5a0c0c"/>
+  <polygon points="1050.0,122.0 1058.9,93.3 1072.0,101.6" fill="#701010"/>
+  <polygon points="1050.0,122.0 1072.0,101.6 1079.3,115.3" fill="#5a0c0c"/>
+  <polygon points="1050.0,122.0 1079.3,115.3 1078.7,130.9" fill="#701010"/>
+  <circle cx="1050.0" cy="122" r="14" fill="#ff3b2f"/>
+  <circle cx="1050.0" cy="122" r="26" fill="#ff3b2f" opacity="0.25"/>
+  <circle cx="1044.0" cy="116" r="4" fill="#ffd3c9"/>
+  <text x="1050.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="17" fill="#f7f1e1" text-anchor="middle">2001: A SPACE ODYSSEY</text>
+  <text x="1050.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Arthur C. Clarke</text>
+  <polygon points="899.0,80.0 901.0,80.0 901.0,220.0 899.0,220.0" fill="#2d3650"/>
+  <circle cx="1350.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="1350.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#f2c230" text-anchor="middle">1984</text>
+  <polygon points="1316.0,82.0 1360.0,82.0 1360.0,132.0 1338.0,162.0 1316.0,132.0" fill="#5a6d86"/>
+  <polygon points="1316.0,82.0 1338.0,82.0 1338.0,162.0 1316.0,132.0" fill="#4a5b72"/>
+  <polygon points="1368.0,114.0 1394.0,114.0 1394.0,136.0 1368.0,136.0" fill="#2b2b2b"/>
+  <polygon points="1394.0,118.0 1404.0,118.0 1404.0,122.0 1394.0,122.0" fill="#c8c8c8"/>
+  <polygon points="1394.0,128.0 1404.0,128.0 1404.0,132.0 1394.0,132.0" fill="#c8c8c8"/>
+  <path d="M1368.0 125 C1354.0 125 1358.0 162 1342.0 168" fill="none" stroke="#2b2b2b" stroke-width="6"/>
+  <text x="1350.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">THE TERMINATOR</text>
+  <text x="1350.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">James Cameron</text>
+  <polygon points="1199.0,80.0 1201.0,80.0 1201.0,220.0 1199.0,220.0" fill="#2d3650"/>
+  <circle cx="1650.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="1650.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#f2c230" text-anchor="middle">1999</text>
+  <polygon points="1620.0,132.0 1680.0,132.0 1680.0,158.0 1620.0,158.0" fill="#a83226"/>
+  <polygon points="1624.0,102.0 1676.0,102.0 1672.0,134.0 1628.0,134.0" fill="#c0392b"/>
+  <path d="M1606.0 162 L1606.0 108 Q1650.0 58 1694.0 108 L1694.0 162" fill="none" stroke="#d9b44a" stroke-width="5"/>
+  <path d="M1628.0 92.8 L1628.0 162.0" stroke="#d9b44a" stroke-width="4"/>
+  <path d="M1650.0 84.0 L1650.0 162.0" stroke="#d9b44a" stroke-width="4"/>
+  <path d="M1672.0 92.8 L1672.0 162.0" stroke="#d9b44a" stroke-width="4"/>
+  <polygon points="1600.0,162.0 1700.0,162.0 1700.0,168.0 1600.0,168.0" fill="#d9b44a"/>
+  <text x="1650.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">THE MATRIX</text>
+  <text x="1650.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">The Wachowskis</text>
+  <polygon points="1499.0,80.0 1501.0,80.0 1501.0,220.0 1499.0,220.0" fill="#2d3650"/>
+  <circle cx="1950.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="1950.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="1910.0,92.0 1990.0,92.0 1984.0,158.0 1916.0,158.0" fill="#9aa3ad"/>
+  <polygon points="1910.0,92.0 1950.0,92.0 1950.0,158.0 1916.0,158.0" fill="#b8c0c8"/>
+  <polygon points="1918.0,116.0 1982.0,116.0 1982.0,128.0 1918.0,128.0" fill="#1b1b1b"/>
+  <polygon points="1952.0,118.0 1970.0,118.0 1970.0,126.0 1952.0,126.0" fill="#ff3b2f"/>
+  <text x="1950.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">THE CYLONS</text>
+  <text x="1950.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Battlestar Galactica</text>
+  <polygon points="1799.0,80.0 1801.0,80.0 1801.0,220.0 1799.0,220.0" fill="#2d3650"/>
+  <circle cx="2250.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="2250.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="2206.0,102.0 2294.0,102.0 2294.0,152.0 2206.0,152.0" fill="#cfe6f0" opacity="0.85"/>
+  <polygon points="2206.0,102.0 2220.0,88.0 2308.0,88.0 2294.0,102.0" fill="#e6f3f8"/>
+  <circle cx="2220.0" cy="128" r="5" fill="#ff3b2f"/>
+  <circle cx="2235.0" cy="128" r="5" fill="#f2d16b"/>
+  <circle cx="2250.0" cy="128" r="5" fill="#3c8de8"/>
+  <circle cx="2265.0" cy="128" r="5" fill="#5fbf4a"/>
+  <circle cx="2280.0" cy="128" r="5" fill="#f2d16b"/>
+  <text x="2250.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">ORAC</text>
+  <text x="2250.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Blake's 7</text>
+  <polygon points="2099.0,80.0 2101.0,80.0 2101.0,220.0 2099.0,220.0" fill="#2d3650"/>
+  <circle cx="2550.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="2550.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="2524.0,112.0 2576.0,112.0 2576.0,156.0 2524.0,156.0" fill="#e9edf2"/>
+  <path d="M2524.0 112 A26 26 0 0 1 2576.0 112 Z" fill="#c9d0d8"/>
+  <circle cx="2550.0" cy="100" r="6" fill="#1b1b1b"/>
+  <polygon points="2514.0,118.0 2522.0,118.0 2522.0,162.0 2514.0,162.0" fill="#c9d0d8"/>
+  <polygon points="2578.0,118.0 2586.0,118.0 2586.0,162.0 2578.0,162.0" fill="#c9d0d8"/>
+  <polygon points="2534.0,128.0 2566.0,128.0 2566.0,134.0 2534.0,134.0" fill="#3c8de8"/>
+  <text x="2550.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">THE DROIDS</text>
+  <text x="2550.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Star Wars</text>
+  <polygon points="2399.0,80.0 2401.0,80.0 2401.0,220.0 2399.0,220.0" fill="#2d3650"/>
+  <circle cx="2850.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="2850.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="2850.0,118.0 2882.5,128.0 2870.4,145.2" fill="#a7b0b8"/>
+  <polygon points="2850.0,118.0 2870.4,145.2 2850.5,152.0" fill="#949ea7"/>
+  <polygon points="2850.0,118.0 2850.5,152.0 2830.4,145.8" fill="#a7b0b8"/>
+  <polygon points="2850.0,118.0 2830.4,145.8 2817.8,129.0" fill="#949ea7"/>
+  <polygon points="2850.0,118.0 2817.8,129.0 2817.5,108.0" fill="#a7b0b8"/>
+  <polygon points="2850.0,118.0 2817.5,108.0 2829.6,90.8" fill="#949ea7"/>
+  <polygon points="2850.0,118.0 2829.6,90.8 2849.5,84.0" fill="#a7b0b8"/>
+  <polygon points="2850.0,118.0 2849.5,84.0 2869.6,90.2" fill="#949ea7"/>
+  <polygon points="2850.0,118.0 2869.6,90.2 2882.2,107.0" fill="#a7b0b8"/>
+  <polygon points="2850.0,118.0 2882.2,107.0 2882.5,128.0" fill="#949ea7"/>
+  <polygon points="2832.0,110.0 2844.0,110.0 2844.0,116.0 2832.0,116.0" fill="#1b1b1b"/>
+  <polygon points="2856.0,110.0 2868.0,110.0 2868.0,116.0 2856.0,116.0" fill="#1b1b1b"/>
+  <path d="M2836.0 138 Q2850.0 128 2864.0 138" fill="none" stroke="#1b1b1b" stroke-width="4"/>
+  <polygon points="2870.0,68.0 2896.0,68.0 2896.0,82.0 2876.0,82.0" fill="#7d8791"/>
+  <text x="2850.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">MARVIN</text>
+  <text x="2850.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Hitchhiker's Guide</text>
+  <polygon points="2699.0,80.0 2701.0,80.0 2701.0,220.0 2699.0,220.0" fill="#2d3650"/>
+  <circle cx="3150.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="3150.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="3110.0,102.0 3132.0,102.0 3132.0,162.0 3110.0,162.0" fill="#2c3550"/>
+  <polygon points="3116.0,108.0 3120.0,108.0 3120.0,112.0 3116.0,112.0" fill="#f28c28"/>
+  <polygon points="3134.0,76.0 3156.0,76.0 3156.0,162.0 3134.0,162.0" fill="#384365"/>
+  <polygon points="3140.0,82.0 3144.0,82.0 3144.0,86.0 3140.0,86.0" fill="#f28c28"/>
+  <polygon points="3160.0,92.0 3182.0,92.0 3182.0,162.0 3160.0,162.0" fill="#2c3550"/>
+  <polygon points="3166.0,98.0 3170.0,98.0 3170.0,102.0 3166.0,102.0" fill="#f28c28"/>
+  <polygon points="3182.0,66.0 3204.0,66.0 3204.0,162.0 3182.0,162.0" fill="#232b44"/>
+  <polygon points="3188.0,72.0 3192.0,72.0 3192.0,76.0 3188.0,76.0" fill="#f28c28"/>
+  <path d="M3104.0 72.0 L3098.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <path d="M3119.0 72.0 L3113.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <path d="M3134.0 72.0 L3128.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <path d="M3149.0 72.0 L3143.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <path d="M3164.0 72.0 L3158.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <path d="M3179.0 72.0 L3173.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <path d="M3194.0 72.0 L3188.0 92.0" stroke="#7fb2d6" stroke-width="2"/>
+  <text x="3150.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">BLADE RUNNER</text>
+  <text x="3150.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">and Alien</text>
+  <polygon points="2999.0,80.0 3001.0,80.0 3001.0,220.0 2999.0,220.0" fill="#2d3650"/>
+  <circle cx="3450.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="3450.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="3410.0,82.0 3490.0,82.0 3490.0,162.0 3410.0,162.0" fill="#12361f"/>
+  <path d="M3420.0 102.0 L3460.0 102.0" stroke="#5fe08a" stroke-width="3"/>
+  <path d="M3460.0 102.0 L3460.0 142.0" stroke="#5fe08a" stroke-width="3"/>
+  <path d="M3420.0 132.0 L3440.0 132.0" stroke="#5fe08a" stroke-width="3"/>
+  <path d="M3440.0 132.0 L3440.0 152.0" stroke="#5fe08a" stroke-width="3"/>
+  <path d="M3470.0 122.0 L3480.0 122.0" stroke="#5fe08a" stroke-width="3"/>
+  <circle cx="3420.0" cy="102" r="4" fill="#5fe08a"/>
+  <circle cx="3460.0" cy="142" r="4" fill="#5fe08a"/>
+  <circle cx="3420.0" cy="132" r="4" fill="#5fe08a"/>
+  <circle cx="3440.0" cy="152" r="4" fill="#5fe08a"/>
+  <circle cx="3480.0" cy="122" r="4" fill="#5fe08a"/>
+  <text x="3450.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">NEUROMANCER</text>
+  <text x="3450.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">William Gibson</text>
+  <polygon points="3299.0,80.0 3301.0,80.0 3301.0,220.0 3299.0,220.0" fill="#2d3650"/>
+  <circle cx="3750.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="3750.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="3720.0,92.0 3780.0,92.0 3780.0,152.0 3720.0,152.0" fill="#d9b44a"/>
+  <polygon points="3730.0,102.0 3770.0,102.0 3770.0,142.0 3730.0,142.0" fill="#b8932f"/>
+  <polygon points="3724.0,84.0 3730.0,84.0 3730.0,92.0 3724.0,92.0" fill="#c8c8c8"/>
+  <polygon points="3712.0,96.0 3720.0,96.0 3720.0,102.0 3712.0,102.0" fill="#c8c8c8"/>
+  <polygon points="3724.0,152.0 3730.0,152.0 3730.0,160.0 3724.0,160.0" fill="#c8c8c8"/>
+  <polygon points="3780.0,96.0 3788.0,96.0 3788.0,102.0 3780.0,102.0" fill="#c8c8c8"/>
+  <polygon points="3740.0,84.0 3746.0,84.0 3746.0,92.0 3740.0,92.0" fill="#c8c8c8"/>
+  <polygon points="3712.0,112.0 3720.0,112.0 3720.0,118.0 3712.0,118.0" fill="#c8c8c8"/>
+  <polygon points="3740.0,152.0 3746.0,152.0 3746.0,160.0 3740.0,160.0" fill="#c8c8c8"/>
+  <polygon points="3780.0,112.0 3788.0,112.0 3788.0,118.0 3780.0,118.0" fill="#c8c8c8"/>
+  <polygon points="3756.0,84.0 3762.0,84.0 3762.0,92.0 3756.0,92.0" fill="#c8c8c8"/>
+  <polygon points="3712.0,128.0 3720.0,128.0 3720.0,134.0 3712.0,134.0" fill="#c8c8c8"/>
+  <polygon points="3756.0,152.0 3762.0,152.0 3762.0,160.0 3756.0,160.0" fill="#c8c8c8"/>
+  <polygon points="3780.0,128.0 3788.0,128.0 3788.0,134.0 3780.0,134.0" fill="#c8c8c8"/>
+  <polygon points="3772.0,84.0 3778.0,84.0 3778.0,92.0 3772.0,92.0" fill="#c8c8c8"/>
+  <polygon points="3712.0,144.0 3720.0,144.0 3720.0,150.0 3712.0,150.0" fill="#c8c8c8"/>
+  <polygon points="3772.0,152.0 3778.0,152.0 3778.0,160.0 3772.0,160.0" fill="#c8c8c8"/>
+  <polygon points="3780.0,144.0 3788.0,144.0 3788.0,150.0 3780.0,150.0" fill="#c8c8c8"/>
+  <text x="3750.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">DATA</text>
+  <text x="3750.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Star Trek: TNG</text>
+  <polygon points="3599.0,80.0 3601.0,80.0 3601.0,220.0 3599.0,220.0" fill="#2d3650"/>
+  <circle cx="4050.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="4050.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="4050.0,122.0 4088.2,133.8 4074.0,154.0" fill="#c0392b"/>
+  <polygon points="4050.0,122.0 4074.0,154.0 4050.6,162.0" fill="#a83226"/>
+  <polygon points="4050.0,122.0 4050.6,162.0 4026.9,154.7" fill="#d24a3a"/>
+  <polygon points="4050.0,122.0 4026.9,154.7 4012.1,134.9" fill="#c0392b"/>
+  <polygon points="4050.0,122.0 4012.1,134.9 4011.8,110.2" fill="#a83226"/>
+  <polygon points="4050.0,122.0 4011.8,110.2 4026.0,90.0" fill="#d24a3a"/>
+  <polygon points="4050.0,122.0 4026.0,90.0 4049.4,82.0" fill="#c0392b"/>
+  <polygon points="4050.0,122.0 4049.4,82.0 4073.1,89.3" fill="#a83226"/>
+  <polygon points="4050.0,122.0 4073.1,89.3 4087.9,109.1" fill="#d24a3a"/>
+  <polygon points="4050.0,122.0 4087.9,109.1 4088.2,133.8" fill="#c0392b"/>
+  <circle cx="4050.0" cy="122" r="52" fill="#ff6a4a" opacity="0.2"/>
+  <text x="4050.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">HOLLY &amp; KRYTEN</text>
+  <text x="4050.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Red Dwarf</text>
+  <polygon points="3899.0,80.0 3901.0,80.0 3901.0,220.0 3899.0,220.0" fill="#2d3650"/>
+  <circle cx="4350.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="4350.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="4300.0,142.0 4400.0,102.0 4360.0,132.0" fill="#d9dde3"/>
+  <polygon points="4300.0,142.0 4360.0,132.0 4340.0,156.0" fill="#aab2bc"/>
+  <polygon points="4300.0,142.0 4288.0,136.0 4296.0,150.0" fill="#f28c28"/>
+  <text x="4350.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">SKYWARD</text>
+  <text x="4350.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Brandon Sanderson</text>
+  <polygon points="4199.0,80.0 4201.0,80.0 4201.0,220.0 4199.0,220.0" fill="#2d3650"/>
+  <circle cx="4650.0" cy="62" r="9" fill="#f2c230"/>
+  <text x="4650.0" y="52.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f2c230" text-anchor="middle">MY PICK</text>
+  <polygon points="4628.0,96.0 4672.0,96.0 4672.0,162.0 4628.0,162.0" fill="#c9ced4"/>
+  <polygon points="4628.0,96.0 4642.0,96.0 4642.0,162.0 4628.0,162.0" fill="#aeb4bb"/>
+  <polygon points="4628.0,116.0 4672.0,116.0 4672.0,140.0 4628.0,140.0" fill="#3c8de8"/>
+  <polygon points="4626.0,94.0 4634.0,72.0 4644.0,86.0 4650.0,68.0 4656.0,86.0 4666.0,72.0 4674.0,94.0" fill="#f2c230"/>
+  <text x="4650.0" y="196.0" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#f7f1e1" text-anchor="middle">SKIPPY</text>
+  <text x="4650.0" y="218.0" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="15" fill="#aeb7cc" text-anchor="middle">Expeditionary Force</text>
+  <polygon points="4499.0,80.0 4501.0,80.0 4501.0,220.0 4499.0,220.0" fill="#2d3650"/>
+</svg>

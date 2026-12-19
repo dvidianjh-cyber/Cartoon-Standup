@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <!-- Samaritan: a glowing red triangle. Anchor: bottom centre. Made by art/make_ai.py. -->
+  <polygon points="110,20 200,190 20,190" fill="#ff3b2f" opacity="0.18"/>
+  <polygon points="110,40 186,182 34,182" fill="none" stroke="#ff3b2f" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="110,74 158,166 62,166" fill="#c0392b" opacity="0.55"/>
+  <polygon points="110,104 132,148 88,148" fill="#ff6a4a"/>
+</svg>
