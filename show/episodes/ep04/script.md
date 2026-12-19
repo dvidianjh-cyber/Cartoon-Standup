@@ -72,7 +72,7 @@ JAMES (building): We have mapped out almost every single worst-case scenario, bl
 
 JAMES (landing it): Long before a single line of modern neural network code was ever written.
 
-**CHAPTER CARD: 150 YEARS OF STRESS-TESTING THE FUTURE.** A title-card-style page, 2.5 seconds, not spoken.
+**CHAPTER CARD: 150 YEARS OF STRESS-TESTING THE FUTURE.** A chapter card in the title-card style, 2.5 seconds with the chapter sting, not spoken.
 
 **THE STUDY.** A timeline strip slides in across the top of the frame, above his head, and moves along to each year as he reaches it, each with a simple icon.
 
