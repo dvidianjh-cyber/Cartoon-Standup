@@ -7,7 +7,8 @@
 # propped up ([idle, blink]). Art by art/make_ai.py. The ministry has the counter (front) and
 # FORM 27B/6 (form_stack, front) sliding in. The study has the timeline strip across the top
 # (bottom at y 300); each year is its own scene, and the strip slides on to entry i, centred
-# mid-frame at x = 2610 - 300 i, as the scene starts.
+# mid-frame at x = 2610 - 300 i, as the scene starts. The chapter card (chapter_stress_test, by
+# art/make_ai.py) is a silent 2.5 s scene with nobody in it.
 episode: ep04
 title: Why I'm Not Afraid of AI (Part 1)
 display_title: Why I'm Not Afraid of AI (Part 1)
@@ -186,6 +187,14 @@ scenes:
     text: Long before a single line of modern neural network code was ever written.
     direction: landing it
     pause_after: 0.4
+- name: chapter_stress_test
+  backdrop: chapter_stress_test
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, present: false}
+  lead_in: 0
+  tail: 0
+  lines:
+  - wait: 2.5
 - name: timeline_in
   backdrop: study
   handheld: {sway: 0.25}

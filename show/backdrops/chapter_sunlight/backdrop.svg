@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <!-- Chapter card: STEPPING OUT INTO THE SUNLIGHT. Made by art/make_ai.py. -->
+  <polygon points="0.0,0.0 720.0,0.0 720.0,1280.0 0.0,1280.0" fill="#2a1a24"/>
+  <polygon points="611.8,491.5 588.6,501.8 581.8,481.6 594.8,470.4" fill="#9b59d0" opacity="0.8"/>
+  <polygon points="141.2,1156.7 106.8,1177.6 85.7,1143.7 116.7,1128.9" fill="#f28c28" opacity="0.8"/>
+  <polygon points="31.9,905.2 9.4,915.8 -2.4,896.3 18.0,884.0" fill="#3c8de8" opacity="0.8"/>
+  <polygon points="723.3,771.2 689.1,797.6 666.5,753.7 702.9,725.4" fill="#3c8de8" opacity="0.8"/>
+  <polygon points="57.0,130.4 35.6,138.1 25.9,122.9 41.9,110.8" fill="#f7f1e1" opacity="0.8"/>
+  <polygon points="671.3,1015.0 640.1,1025.7 628.8,998.0 652.7,975.8" fill="#f7f1e1" opacity="0.8"/>
+  <polygon points="707.1,849.9 668.7,865.4 646.8,831.7 682.1,816.0" fill="#e8473c" opacity="0.8"/>
+  <polygon points="42.0,584.6 8.3,603.8 -0.2,573.9 17.9,552.3" fill="#e8473c" opacity="0.8"/>
+  <polygon points="147.5,626.7 127.3,635.8 110.8,613.5 134.1,602.0" fill="#5fbf4a" opacity="0.8"/>
+  <polygon points="667.5,274.8 637.9,289.6 625.5,265.4 647.2,253.9" fill="#f28c28" opacity="0.8"/>
+  <polygon points="646.6,1193.4 602.1,1207.9 580.0,1179.9 615.2,1154.0" fill="#5fbf4a" opacity="0.8"/>
+  <polygon points="90.8,1278.5 62.4,1295.6 52.6,1267.2 69.6,1250.0" fill="#e8473c" opacity="0.8"/>
+  <polygon points="93.1,338.5 66.2,362.3 46.3,325.5 75.6,307.2" fill="#9b59d0" opacity="0.8"/>
+  <polygon points="119.4,152.2 82.9,171.9 73.6,139.2 94.2,121.1" fill="#9b59d0" opacity="0.8"/>
+  <g transform="translate(360 544) rotate(-3)">
+  <polygon points="-307.2,-32.6 317.0,-34.6 323.7,40.7 -306.9,48.2" fill="#000000" opacity="0.3"/>
+  <polygon points="-312.2,-39.6 312.0,-41.6 318.7,33.7 -311.9,41.2" fill="#f7f1e1"/>
+  <text x="0.0" y="23.0" font-family="'Arial Black', 'Arial Bold', Impact, sans-serif" font-weight="900" font-size="64" fill="#1b1b1b" text-anchor="middle">STEPPING OUT</text>
+  </g>
+  <g transform="translate(360 640) rotate(2.5)">
+  <polygon points="-209.8,-28.5 219.9,-34.6 223.9,47.7 -208.6,40.7" fill="#000000" opacity="0.3"/>
+  <polygon points="-214.8,-35.5 214.9,-41.6 218.9,40.7 -213.6,33.7" fill="#3c8de8"/>
+  <text x="0.0" y="23.0" font-family="'Arial Black', 'Arial Bold', Impact, sans-serif" font-weight="900" font-size="64" fill="#ffffff" text-anchor="middle">INTO THE</text>
+  </g>
+  <g transform="translate(360 736) rotate(-1.5)">
+  <polygon points="-209.2,-34.0 223.1,-34.6 223.9,43.2 -212.0,43.1" fill="#000000" opacity="0.3"/>
+  <polygon points="-214.2,-41.0 218.1,-41.6 218.9,36.2 -217.0,36.1" fill="#f7f1e1"/>
+  <text x="0.0" y="23.0" font-family="'Arial Black', 'Arial Bold', Impact, sans-serif" font-weight="900" font-size="64" fill="#1b1b1b" text-anchor="middle">SUNLIGHT</text>
+  </g>
+</svg>

@@ -38,6 +38,7 @@ drawn and framed this way; the series is still called "the stand-up".
 ## Locations (backdrops)
 - **street**: terraced street, walking towards camera (depth backdrop: `motion: { type: recede, speed: 0.6, period: 2.0 }`). The houses are drawn self-similar, so the base zoom-loops seamlessly (`zoom` in backdrop.json), and lampposts, trees, bins and parked cars are sprites with `sync: true`, so everything at one depth moves at one speed.
 - **high_street**: James stands on the near pavement; behind him the road, the far pavement and the shops across it: Pemberton & Gall solicitors, Fone Doctor (phone unlocking), Spin Cycle records. Static (no scroll). Scene `depth: { y: 0, scale: 0 }`; passers-by on depth -3, traffic on the far lane (`y: 790`, scale 0.9, depth -2, driving right) and near lane (`y: 872`, scale 1.0, depth -1, driving left), as `move:` set pieces.
+- **chapter_*** (ep04, ep05): chapter heading pages in the title-card look (plum, words on paper scraps), drawn by art/make_ai.py. A silent 2.5 s scene with nobody in it (`present: false`); James's chapter headings are shown, never read out.
 - **black**: plain black, for the blackout before the end card.
 - **lounge**: James's sofa in front of the vinyl shelves and turntable, window on the right.
 - **bath**: tiles, frosted window, striped towel, candles and a rubber duck; with `bath_tub` in front. Phone propped on the edge (`sway: 0.25`).

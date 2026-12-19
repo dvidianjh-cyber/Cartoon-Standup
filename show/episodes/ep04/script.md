@@ -1,6 +1,6 @@
 # Why I'm Not Afraid of AI (Part 1)
 
-*Rendered Rants. A vlog, filmed upright: JAMES films himself on his phone, propped up on the counter of a faceless ministry and then in his study. Part 1 of 2, from the script "Why I'm Not Afraid of AI (And Why Sci-Fi Makes Me Optimistic)" by James; his words, split into short lines for the voice. Part 2 is ep05. The last line is new, to bridge the two.*
+*Rendered Rants. A vlog, filmed upright: JAMES films himself on his phone, propped up on the counter of a faceless ministry and then in his study. Part 1 of 2, from the script "Why I'm Not Afraid of AI (And Why Sci-Fi Makes Me Optimistic)" by James; his words, split into short lines for the voice. Part 2 is ep05. The last line is new, to bridge the two. Chapter headings are silent title-card pages, not read out.*
 
 **Title card:** Why I'm Not Afraid of AI (Part 1)
 
@@ -72,7 +72,9 @@ JAMES (building): We have mapped out almost every single worst-case scenario, bl
 
 JAMES (landing it): Long before a single line of modern neural network code was ever written.
 
-**150 YEARS OF STRESS-TESTING THE FUTURE.** The study. A timeline strip slides in across the top of the frame, above his head, and moves along to each year as he reaches it, each with a simple icon.
+**CHAPTER CARD: 150 YEARS OF STRESS-TESTING THE FUTURE.** A title-card-style page, 2.5 seconds, not spoken.
+
+**THE STUDY.** A timeline strip slides in across the top of the frame, above his head, and moves along to each year as he reaches it, each with a simple icon.
 
 JAMES (rolling up his sleeves): Just look at how long we've been stress-testing this.
 

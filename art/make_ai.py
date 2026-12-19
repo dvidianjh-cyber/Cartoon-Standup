@@ -456,7 +456,49 @@ def meadow():
     write("backdrops", "meadow", {"backdrop.svg": svg(W, H, b, "Rolling green hills, wildflowers, the sun top right in a big blue sky. Made by art/make_ai.py.")})
 
 
+# ------------------------------------------------------------------ chapter cards
+# Silent title-card-style "chapter heading" pages between sections, in the look of the series'
+# title cards (titles/titles.yaml): the plum background, each line on a scrap of cut paper.
+PAPER = ["#e8473c", "#3c8de8", "#f7f1e1", "#5fbf4a", "#9b59d0", "#f28c28"]
+CHAPTERS = {
+    "chapter_stress_test": ["150 YEARS", "OF STRESS-TESTING", "THE FUTURE"],
+    "chapter_transparency": ["THE", "TRANSPARENCY", "PARADOX"],
+    "chapter_morality": ["LEARNING", "MORALITY", "FROM US"],
+    "chapter_sunlight": ["STEPPING OUT", "INTO THE", "SUNLIGHT"],
+}
+
+
+def chapter_cards():
+    for name, lines in CHAPTERS.items():
+        rnd = seeded(sum(map(ord, name)))
+        b = [rect(0, 0, W, H, "#2a1a24")]
+        for _ in range(14):   # loose scraps of paper around the edges
+            x, y = rnd.choice([rnd.uniform(0, 140), rnd.uniform(580, W)]), rnd.uniform(0, H)
+            r = rnd.uniform(14, 34)
+            b.append(poly([(x + r * math.cos(a) * rnd.uniform(0.7, 1.2), y + r * math.sin(a) * rnd.uniform(0.7, 1.2))
+                           for a in (0.3, 1.9, 3.4, 4.8)], rnd.choice(PAPER), ' opacity="0.8"'))
+        longest = max(map(len, lines))
+        size = min(78, round(600 / (0.78 * longest)))
+        y = H / 2 - (len(lines) - 1) * size * 0.75
+        for i, ln in enumerate(lines):
+            w = len(ln) * size * 0.78 + size * 0.6
+            h = size * 1.3
+            rot = (-3, 2.5, -1.5, 3)[i % 4]
+            col = "#f7f1e1" if i != 1 else PAPER[(len(name) + i) % 2]
+            ink = "#1b1b1b" if col == "#f7f1e1" else "#ffffff"
+            j = [rnd.uniform(0, 8) for _ in range(6)]
+            pts = [(-w / 2 + j[0], -h / 2 + j[1]), (w / 2 - j[2], -h / 2), (w / 2, h / 2 - j[3]), (-w / 2 + j[4], h / 2 - j[5])]
+            b.append(f'<g transform="translate(360 {y:.0f}) rotate({rot})">')
+            b.append(poly([(px + 5, py + 7) for px, py in pts], "#000000", ' opacity="0.3"'))
+            b.append(poly(pts, col))
+            b.append(text(0, size * 0.36, ln, size, ink, family="'Arial Black', 'Arial Bold', Impact, sans-serif"))
+            b.append("</g>")
+            y += size * 1.5
+        write("backdrops", name, {"backdrop.svg": svg(W, H, b, f"Chapter card: {' '.join(lines)}. Made by art/make_ai.py.")})
+
+
 def main():
+    chapter_cards()
     ministry()
     study()
     timeline()
