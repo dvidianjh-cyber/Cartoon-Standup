@@ -36,7 +36,7 @@ scenes:
     direction: a small smile
     pause_after: 0.4
     beats:
-    - {character: james, action: nod, start: 2.4}
+    - {character: james, action: nod, start: 1.6}
 - name: chapter_transparency
   card: "The Transparency Paradox"
 - name: poi_intro
@@ -195,7 +195,7 @@ scenes:
     direction: a beat
     pause_after: 0.4
     action: still
-    tilt: {angle: -5, start: 0.2, dur: 1.6}
+    tilt: {angle: -5, start: 0.1, dur: 0.9}
 - name: street_parents
   backdrop: street
   motion: {type: recede, speed: 0.6, period: 2.0}
@@ -287,7 +287,7 @@ scenes:
     pause_after: 0.6
     action: still
     beats:
-    - {character: james, action: nod, start: 1.6}
+    - {character: james, action: nod, start: 0.5}
 - name: doors_open
   backdrop: meadow
   handheld: {sway: 0.25}
@@ -394,7 +394,7 @@ scenes:
     pause_after: 0.4
     action: still
     beats:
-    - {character: james, action: nod, start: 2.4}
+    - {character: james, action: nod, start: 1.6}
   - wait: 2.0
     zoom: {scale: 1.15, ramp: 1.0}
 - name: blackout
