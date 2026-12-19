@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240">
+  <!-- The ministry counter's edge across the bottom of the frame. Anchor: bottom centre. Made by art/make_ai.py. -->
+  <polygon points="0.0,40.0 720.0,40.0 720.0,240.0 0.0,240.0" fill="#6f6a5c"/>
+  <polygon points="0.0,40.0 720.0,40.0 720.0,58.0 0.0,58.0" fill="#8a8474"/>
+  <polygon points="0.0,58.0 720.0,58.0 720.0,66.0 0.0,66.0" fill="#55513f"/>
+  <polygon points="0.0,66.0 720.0,66.0 720.0,240.0 0.0,240.0" fill="#5f5a4c"/>
+  <polygon points="40.0,30.0 160.0,26.0 166.0,44.0 38.0,48.0" fill="#efe7cf"/>
+  <polygon points="60.0,32.0 140.0,32.0 140.0,36.0 60.0,36.0" fill="#b9b19a"/>
+</svg>
