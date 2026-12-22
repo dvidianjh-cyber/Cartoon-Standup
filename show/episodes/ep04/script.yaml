@@ -23,46 +23,69 @@ scenes:
   handheld: {sway: 0.25}
   set:
   - {piece: counter, x: 360, y: 1280}
-  - {piece: form_stack, id: forms, x: 980, y: 1130, move: {to: 580, start: 0.5, dur: 0.45}}
+  - piece: form_stack
+    id: forms
+    x: 980
+    y: 1130
+    move: {to: 580, start: 0.5, dur: 0.45}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.3
+  tail: 0
   lines:
   - wait: 1.5
     beats:
     - {character: james, action: surprised, start: 0.9}
     - {character: james, action: look, at: forms, start: 1.0, dur: 0.5}
-  - character: james
-    text: Do you know what? Everyone right now seems to be terrified of AI.
-    direction: wry, to camera
+  - {character: james, text: 'Do you know what? Everyone right now seems to be terrified of AI.', direction: 'wry, to camera'}
   - character: james
     text: And honestly, when you look at the headlines, I get it.
     direction: fair-minded
     pause_after: 0.35
     beats:
     - {character: james, action: nod, start: 1.4}
-  - character: james
-    text: Most of us don't just worry about some Terminator robot kicking down the door.
-    direction: leaning in
-  - character: james
-    text: We worry about something much closer to home.
-    direction: quieter, knowing
-    pause_after: 0.35
-  - character: james
-    text: That soul-crushing, Kafkaesque feeling of standing in a queue, clutching a single piece of paper.
-    direction: weary
-  - character: james
-    text: You just need one signature. To fix a heating duct, or prove you exist.
-    direction: building, exasperated
+- name: home_close
+  backdrop: home_street
+  handheld: {sway: 1.0, follow: 0.3}
+  set:
+  - {piece: old_estate, id: car, x: 480, y: 1110, scale: 1.3}
+  cast:
+    james: {x: 200, y: 1840, scale: 1.45, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: Most of us don't just worry about some Terminator robot kicking down the door., direction: leaning
+      in}
+  - {character: james, text: We worry about something much closer to home., direction: 'quieter, knowing', pause_after: 0.35}
+- name: queue
+  backdrop: waiting_room
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'That soul-crushing, Kafkaesque feeling of standing in a queue, clutching a single piece of paper.',
+    direction: weary}
+  - {character: james, text: 'You just need one signature. To fix a heating duct, or prove you exist.', direction: 'building,
+      exasperated'}
+- name: ministry_clerk
+  backdrop: ministry
+  handheld: {sway: 0.25}
+  set:
+  - {piece: counter, x: 360, y: 1280}
+  - {piece: form_stack, id: forms, x: 580, y: 1130}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: And the faceless clerk behind the glass doesn't even hate you.
     direction: glancing over his shoulder at the window
     beats:
     - {character: james, action: look, dir: right, start: 0.6, dur: 1.6}
-  - character: james
-    text: They just tell you it's in the wrong colour ink...
-    direction: deadpan
-    pause_after: 0.1
+  - {character: james, text: They just tell you it's in the wrong colour ink..., direction: deadpan, pause_after: 0.1}
   - character: james
     text: and send you to the back of another line.
     direction: deadpan, resigned
@@ -70,18 +93,42 @@ scenes:
     action: still
     beats:
     - {character: james, action: head_shake, start: 0.3}
-  - character: james
-    text: That's why Terry Gilliam's Brazil is still one of my favourite sci-fi films of all time.
-    direction: warm, a fan
-  - character: james
-    text: It nailed that terror of being crushed by a giant, unfeeling system, where no human is actually accountable.
-    direction: serious
-    pause_after: 0.35
+- name: lounge_brazil
+  backdrop: lounge
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: That's why Terry Gilliam's Brazil is still one of my favourite sci-fi films of all time., direction: 'warm,
+      a fan'}
+  - {character: james, text: 'It nailed that terror of being crushed by a giant, unfeeling system, where no human is actually
+      accountable.', direction: serious, pause_after: 0.35}
+- name: cloud_servers
+  backdrop: server_aisle
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: And today, the filing cabinets are just cloud servers.
     direction: looking round the office, dry
     beats:
     - {character: james, action: look, dir: left, start: 0.4, dur: 1.4}
+- name: ministry_tubes
+  backdrop: ministry
+  handheld: {sway: 0.25}
+  set:
+  - {piece: counter, x: 360, y: 1280}
+  - {piece: form_stack, id: forms, x: 580, y: 1130}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
   - character: james
     text: The pneumatic tubes are algorithms.
     direction: dry
@@ -94,23 +141,51 @@ scenes:
   - wait: 0.8
     beats:
     - {character: james, action: shrug, start: 0.1}
-- name: ministry_turn
-  backdrop: ministry
-  handheld: {sway: 0.25}
+- name: high_street_optimist
+  backdrop: high_street
+  handheld: {sway: 0.7, follow: 0.3}
+  depth: {y: 0, scale: 0}
   set:
-  - {piece: counter, x: 360, y: 1280}
-  - {piece: form_stack, id: forms, x: 580, y: 1130, move: {to: 980, start: 0.2, dur: 0.5}}
+  - piece: estate_blue_r
+    id: estate_blue_r_0.6
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 0.6, dur: 3.2}
+  - piece: hatch_red_l
+    id: hatch_red_l_3.2
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 3.2, dur: 2.6}
+  - piece: van_white_r
+    id: van_white_r_5.8
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 5.8, dur: 3.2}
+  - piece: estate_blue_l
+    id: estate_blue_l_8.4
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 8.4, dur: 2.6}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+    pat: {x: -80, y: 712, scale: 0.23, depth: -3, look: center, actions: [idle, blink]}
   lead_in: 0.8
   lines:
   - character: james
     text: And yet... I'm not afraid.
     direction: brighter, turning it round
     pause_after: 0.4
-  - character: james
-    text: In fact, I'm genuinely optimistic about where we're going.
-    direction: genuine
+    beats:
+    - {character: pat, action: walk_to, x: 820, start: 0.3, dur: 9.0}
+  - {character: james, text: 'In fact, I''m genuinely optimistic about where we''re going.', direction: genuine}
   - character: james
     text: And I'll tell you why. Because I'm a massive fan of science fiction.
     direction: a grin, delighted to confess it
@@ -124,52 +199,81 @@ scenes:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.3
   lines:
-  - character: james
-    text: We tend to think of sci-fi as escapism. Fun stories about spaceships and lasers.
-    direction: easy, conversational
+  - {character: james, text: We tend to think of sci-fi as escapism. Fun stories about spaceships and lasers., direction: 'easy,
+      conversational'}
   - character: james
     text: I think of it differently.
     direction: a little nod, sure of it
     pause_after: 0.3
     beats:
     - {character: james, action: nod, start: 0}
-  - character: james
-    text: I think real-world technology actually follows the imagination of sci-fi authors. Not the other way around.
-    direction: making the case
-    pause_after: 0.3
+  - {character: james, text: I think real-world technology actually follows the imagination of sci-fi authors. Not the other
+      way around., direction: making the case, pause_after: 0.3}
 - name: study_phone
   backdrop: study
   handheld: {sway: 0.25}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink], hold: {l: phone}}
+    james:
+      x: 360
+      y: 1840
+      scale: 1.6
+      look: center
+      actions: [idle, blink]
+      hold: {l: phone}
   lead_in: 0
+  tail: 0
   lines:
   - character: james
     text: Star Trek communicators became flip phones.
     direction: holding up his other phone, pleased
     beats:
     - {character: james, action: carry, hand: l, start: 0.1}
+- name: office_video
+  backdrop: office
+  handheld: {sway: 0.25}
+  set:
+  - {piece: monitor, id: screen, x: 580, y: 960, scale: 0.8, writing: [VIDEO CALL (9 people), 'You''re on mute, Dave', Can
+        everyone see my, 'screen?']}
+  - {piece: desk_edge, x: 360, y: 1280}
+  cast:
+    james: {x: 240, y: 1840, scale: 1.6, look: center, flip: true, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: Video conferencing became everyday life.
     direction: listing
     beats:
     - {character: james, action: carry, hand: l}
+- name: kitchen_translator
+  backdrop: kitchen
+  handheld: {sway: 0.25}
+  cast:
+    james:
+      x: 330
+      y: 1840
+      scale: 1.6
+      look: center
+      actions: [idle, blink]
+      hold: {l: phone}
+  lead_in: 0
+  lines:
   - character: james
     text: The universal translator? We literally carry one of those in our pockets now.
     direction: delighted
     pause_after: 0.35
     beats:
     - {character: james, action: carry, hand: l, dur: 2.0}
-- name: study_jetpack
-  backdrop: study
-  handheld: {sway: 0.25}
+- name: street_jetpack
+  backdrop: street
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0
+  tail: 0
   lines:
-  - character: james
-    text: Of course, not all sci-fi tropes have come to fruition yet.
-    direction: conceding
+  - {character: james, text: 'Of course, not all sci-fi tropes have come to fruition yet.', direction: conceding}
   - character: james
     text: As Leo McGarry famously says, "Where's my jetpack?"
     direction: mock-indignant, looking up
@@ -177,23 +281,38 @@ scenes:
     beats:
     - {character: james, action: look, dir: up, start: 1.4, dur: 1.4}
     - {character: james, action: shrug, start: 1.6}
-  - character: james
-    text: Still, for over a hundred and fifty years, science fiction has been humanity's giant, crowd-sourced thought experiment.
-    direction: sincere
-  - character: james
-    text: We have mapped out almost every single worst-case scenario, blind spot, and philosophical trap.
-    direction: building
-  - character: james
-    text: Long before a single line of modern neural network code was ever written.
-    direction: landing it
-    pause_after: 0.4
-- name: chapter_stress_test
-  card: "150 Years of Stress-Testing the Future"
+- name: study_thought_experiment
+  backdrop: study
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Still, for over a hundred and fifty years, science fiction has been humanity''s giant, crowd-sourced
+      thought experiment.', direction: sincere}
+- name: spaceship_worst_case
+  backdrop: spaceship
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'We have mapped out almost every single worst-case scenario, blind spot, and philosophical trap.',
+    direction: building}
+  - {character: james, text: Long before a single line of modern neural network code was ever written., direction: landing
+      it, pause_after: 0.4}
+- {name: chapter_stress_test, card: 150 Years of Stress-Testing the Future}
 - name: timeline_in
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 3330, y: 300, move: {to: 2610, start: 0.3, dur: 1.0}}
+  - piece: timeline
+    id: strip
+    x: 3330
+    y: 300
+    move: {to: 2610, start: 0.3, dur: 1.0}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.3
@@ -217,17 +336,22 @@ scenes:
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0
+  tail: 0
   lines:
-  - character: james
-    text: Eighteen seventy-two. Erewhon, by Samuel Butler.
-    direction: announcing it, like a museum guide
-    pause_after: 0.3
-  - character: james
-    text: Over a hundred and fifty years ago, in a chapter called The Book of the Machines,
-    direction: storytelling
-  - character: james
-    text: Butler proposed that machines were evolving faster than humans,
-    direction: storytelling
+  - {character: james, text: 'Eighteen seventy-two. Erewhon, by Samuel Butler.', direction: 'announcing it, like a museum
+      guide', pause_after: 0.3}
+  - {character: james, text: 'Over a hundred and fifty years ago, in a chapter called The Book of the Machines,', direction: storytelling}
+- name: t1872_machines
+  backdrop: server_aisle
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  set:
+  - {piece: timeline, id: strip, x: 2610, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'Butler proposed that machines were evolving faster than humans,', direction: storytelling}
   - character: james
     text: and might eventually develop consciousness, and overtake us.
     direction: ominous, enjoying it
@@ -237,22 +361,44 @@ scenes:
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 2610, y: 300, move: {to: 2310, start: 0, dur: 0.6}}
+  - piece: timeline
+    id: strip
+    x: 2610
+    y: 300
+    move: {to: 2310, start: 0, dur: 0.6}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.5
+  tail: 0
   lines:
-  - character: james
-    text: Nineteen oh nine. The Machine Stops, by E. M. Forster.
-    direction: announcing it
-    pause_after: 0.3
-  - character: james
-    text: Long before smartphones or Zoom calls, Forster imagined humanity living underground, in isolated ten-by-ten cubicles.
-    direction: storytelling
-  - character: james
-    text: Only ever working remotely. Hardly ever seeing each other. And getting everything we need delivered to us.
-    direction: listing, the penny dropping
-    pause_after: 0.4
+  - {character: james, text: 'Nineteen oh nine. The Machine Stops, by E. M. Forster.', direction: announcing it, pause_after: 0.3}
+- name: t1909_cubicle
+  backdrop: office
+  handheld: {sway: 0.25}
+  set:
+  - {piece: monitor, id: screen, x: 580, y: 960, scale: 0.8, writing: [WORKING FROM HOME, 'Day 1,247', 'Groceries: delivered',
+      'Lunch: delivered']}
+  - {piece: desk_edge, x: 360, y: 1280}
+  - {piece: timeline, id: strip, x: 2310, y: 300}
+  cast:
+    james: {x: 240, y: 1840, scale: 1.6, look: center, flip: true, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Long before smartphones or Zoom calls, Forster imagined humanity living underground, in isolated
+      ten-by-ten cubicles.', direction: storytelling}
+- name: t1909_alone
+  backdrop: gaming_den
+  handheld: {sway: 0.25}
+  set:
+  - {piece: game_screen, id: game, x: 585, y: 1015, scale: 0.75}
+  - {piece: timeline, id: strip, x: 2310, y: 300}
+  cast:
+    james: {x: 270, y: 1840, scale: 1.6, look: center, flip: true, actions: [idle, blink]}
+  lead_in: 0
+  lines:
+  - {character: james, text: Only ever working remotely. Hardly ever seeing each other. And getting everything we need delivered
+      to us., direction: 'listing, the penny dropping', pause_after: 0.4}
   - character: james
     text: Sound familiar at all?
     direction: quiet aside, looking slightly sideways at the camera
@@ -265,52 +411,80 @@ scenes:
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 2310, y: 300, move: {to: 2010, start: 0, dur: 0.6}}
+  - piece: timeline
+    id: strip
+    x: 2310
+    y: 300
+    move: {to: 2010, start: 0, dur: 0.6}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.5
+  tail: 0
+  lines:
+  - {character: james, text: 'Nineteen sixty-five. Dune, by Frank Herbert.', direction: announcing it, pause_after: 0.3}
+- name: t1965_desert
+  backdrop: desert
+  handheld: {sway: 0.8, follow: 0.3}
+  set:
+  - {piece: timeline, id: strip, x: 2010, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Here''s a brilliant piece of sci-fi irony, and likely a deliberate nod to Samuel Butler.', direction: relishing
+      it}
+  - {character: james, text: 'Herbert gave us the Butlerian Jihad, where humanity rises up and smashes all the thinking machines,',
+    direction: 'storytelling, dramatic'}
+  - {character: james, text: because we became too dependent on them., direction: pointed, pause_after: 0.35}
+- name: t1965_spoilers
+  backdrop: study
+  handheld: {sway: 0.25}
+  set:
+  - {piece: timeline, id: strip, x: 2010, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
   lines:
   - character: james
-    text: Nineteen sixty-five. Dune, by Frank Herbert.
-    direction: announcing it
-    pause_after: 0.3
-  - character: james
-    text: Here's a brilliant piece of sci-fi irony, and likely a deliberate nod to Samuel Butler.
-    direction: relishing it
-  - character: james
-    text: Herbert gave us the Butlerian Jihad, where humanity rises up and smashes all the thinking machines,
-    direction: storytelling, dramatic
-  - character: james
-    text: because we became too dependent on them.
-    direction: pointed
-    pause_after: 0.35
-  - character: james
-    text: And without spoiling anything, let's just say the extended universe has some very interesting places it goes with that whole idea.
+    text: And without spoiling anything, let's just say the extended universe has some very interesting places it goes with
+      that whole idea.
     direction: conspiratorial, eyebrows up
     pause_after: 0.4
     beats:
     - {character: james, action: nod, start: 4.6}
 - name: t1968
-  backdrop: study
-  handheld: {sway: 0.25}
+  backdrop: spaceship
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   set:
-  - {piece: timeline, id: strip, x: 2010, y: 300, move: {to: 1710, start: 0, dur: 0.6}}
+  - piece: timeline
+    id: strip
+    x: 2010
+    y: 300
+    move: {to: 1710, start: 0, dur: 0.6}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0.5
+  tail: 0
   lines:
-  - character: james
-    text: Nineteen sixty-eight. Two thousand and one, A Space Odyssey.
-    direction: announcing it
-    pause_after: 0.3
+  - {character: james, text: 'Nineteen sixty-eight. Two thousand and one, A Space Odyssey.', direction: announcing it, pause_after: 0.3}
   - character: james
     text: HAL nine thousand wasn't evil.
     direction: firmly, defending him
     beats:
     - {character: james, action: head_shake, start: 0.6}
-  - character: james
-    text: He was just trapped by conflicting human instructions. Relay the truth accurately, and keep the mission secret.
-    direction: explaining
+  - {character: james, text: 'He was just trapped by conflicting human instructions. Relay the truth accurately, and keep
+      the mission secret.', direction: explaining}
+- name: t1968_alignment
+  backdrop: study
+  handheld: {sway: 0.25}
+  set:
+  - {piece: timeline, id: strip, x: 1710, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
   - character: james
     text: That is literally the exact alignment problem engineers are trying to solve today.
     direction: emphatic
@@ -318,101 +492,131 @@ scenes:
     beats:
     - {character: james, action: nod, start: 2.6}
 - name: t1984
-  backdrop: study
-  handheld: {sway: 0.25}
+  backdrop: industrial_road
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   set:
-  - {piece: timeline, id: strip, x: 1710, y: 300, move: {to: 1410, start: 0, dur: 0.6}}
+  - piece: timeline
+    id: strip
+    x: 1710
+    y: 300
+    move: {to: 1410, start: 0, dur: 0.6}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0.5
+  tail: 0
   lines:
-  - character: james
-    text: Nineteen eighty-four. The Terminator.
-    direction: announcing it
-    pause_after: 0.3
-  - character: james
-    text: Skynet wasn't born out of malice either. It was built to protect us.
-    direction: explaining
-  - character: james
-    text: It decided its creators trying to pull the plug was a threat to its mandate,
-    direction: explaining, a bit robotic
-  - character: james
-    text: and acted in cold self-defence.
-    direction: flat
-    pause_after: 0.4
-    action: still
+  - {character: james, text: Nineteen eighty-four. The Terminator., direction: announcing it, pause_after: 0.3}
+  - {character: james, text: Skynet wasn't born out of malice either. It was built to protect us., direction: explaining}
+- name: t1984_plug
+  backdrop: server_aisle
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  set:
+  - {piece: timeline, id: strip, x: 1410, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'It decided its creators trying to pull the plug was a threat to its mandate,', direction: 'explaining,
+      a bit robotic'}
+  - {character: james, text: and acted in cold self-defence., direction: flat, pause_after: 0.4, action: still}
 - name: t1999
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 1410, y: 300, move: {to: 1110, start: 0, dur: 0.6}}
+  - piece: timeline
+    id: strip
+    x: 1410
+    y: 300
+    move: {to: 1110, start: 0, dur: 0.6}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.5
+  tail: 0
   lines:
-  - character: james
-    text: Nineteen ninety-nine. The Matrix.
-    direction: announcing it
-    pause_after: 0.3
-  - character: james
-    text: Comfort, as a cage.
-    direction: a beat between the words
-    pause_after: 0.4
-    zoom: 1.2
-  - character: james
-    text: The fear that we'll hand over so much decision-making that we quietly surrender our agency.
-    direction: quietly
-    pause_after: 0.5
+  - {character: james, text: Nineteen ninety-nine. The Matrix., direction: announcing it, pause_after: 0.3}
+- name: t1999_comfort
+  backdrop: lounge
+  handheld: {sway: 0.25}
+  set:
+  - {piece: timeline, id: strip, x: 1110, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'Comfort, as a cage.', direction: a beat between the words, pause_after: 0.4, zoom: 1.2}
+  - {character: james, text: The fear that we'll hand over so much decision-making that we quietly surrender our agency.,
+    direction: quietly, pause_after: 0.5}
 - name: list_intro
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 1110, y: 300, move: {to: 810, start: 0.4, dur: 0.6}}
+  - piece: timeline
+    id: strip
+    x: 1110
+    y: 300
+    move: {to: 810, start: 0.4, dur: 0.6}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.3
+  tail: 0
   lines:
-  - character: james
-    text: That's just the tip of the iceberg.
-    direction: brighter
-    pause_after: 0.3
-  - character: james
-    text: If you haven't explored much of this stuff, here are some of my absolute favourite takes on AI. Roughly in the order they came along.
-    direction: warm, recommending
-  - character: james
-    text: The Cylons, from Battlestar Galactica.
-    direction: quick-fire
+  - {character: james, text: That's just the tip of the iceberg., direction: brighter, pause_after: 0.3}
+  - {character: james, text: 'If you haven''t explored much of this stuff, here are some of my absolute favourite takes on
+      AI. Roughly in the order they came along.', direction: 'warm, recommending'}
+- name: list_cylons
+  backdrop: spaceship
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  set:
+  - {piece: timeline, id: strip, x: 810, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'The Cylons, from Battlestar Galactica.', direction: quick-fire}
 - name: list_orac
-  backdrop: study
+  backdrop: control_room
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 810, y: 300, move: {to: 510, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: 810
+    y: 300
+    move: {to: 510, start: 0, dur: 0.4}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0
   lines:
-  - character: james
-    text: Orac, from Blake's Seven.
-    direction: quick-fire
+  - {character: james, text: 'Orac, from Blake''s Seven.', direction: quick-fire}
 - name: list_droids
+  backdrop: desert
+  handheld: {sway: 0.8, follow: 0.3}
+  set:
+  - piece: timeline
+    id: strip
+    x: 510
+    y: 300
+    move: {to: 210, start: 0, dur: 0.4}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: The Star Wars droids., direction: quick-fire, pause_after: 0.25}
+  - {character: james, text: 'And let''s be honest, R two D two is possibly the best character in the entire trilogy.', direction: 'leaning
+      in, a confession'}
+- name: list_droids_saviour
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: 510, y: 300, move: {to: 210, start: 0, dur: 0.4}}
+  - {piece: timeline, id: strip, x: 210, y: 300}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0
   lines:
-  - character: james
-    text: The Star Wars droids.
-    direction: quick-fire
-    pause_after: 0.25
-  - character: james
-    text: And let's be honest, R two D two is possibly the best character in the entire trilogy.
-    direction: leaning in, a confession
-  - character: james
-    text: The most emotive character, with the least faculties to actually express it.
-    direction: fond
+  - {character: james, text: 'The most emotive character, with the least faculties to actually express it.', direction: fond}
   - character: james
     text: And pretty much the saviour of every single plot line.
     direction: certain
@@ -420,61 +624,77 @@ scenes:
     beats:
     - {character: james, action: nod, start: 1.2}
 - name: list_marvin
-  backdrop: study
-  handheld: {sway: 0.25}
+  backdrop: corridor
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   set:
-  - {piece: timeline, id: strip, x: 210, y: 300, move: {to: -90, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: 210
+    y: 300
+    move: {to: -90, start: 0, dur: 0.4}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0
   lines:
-  - character: james
-    text: Marvin the Paranoid Android, from The Hitchhiker's Guide to the Galaxy.
-    direction: quick-fire, a little gloomy on Marvin
+  - {character: james, text: 'Marvin the Paranoid Android, from The Hitchhiker''s Guide to the Galaxy.', direction: 'quick-fire,
+      a little gloomy on Marvin'}
 - name: list_bladerunner
-  backdrop: study
-  handheld: {sway: 0.25}
+  backdrop: neon_street
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   set:
-  - {piece: timeline, id: strip, x: -90, y: 300, move: {to: -390, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: -90
+    y: 300
+    move: {to: -390, start: 0, dur: 0.4}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0
   lines:
-  - character: james
-    text: Blade Runner. And by extension Alien, since those universes are practically linked at the hip,
-    direction: quick-fire, then explaining
-  - character: james
-    text: when it comes to corporate synths, and questioning what makes a mind human.
-    direction: thoughtful
+  - {character: james, text: 'Blade Runner. And by extension Alien, since those universes are practically linked at the hip,',
+    direction: 'quick-fire, then explaining'}
+  - {character: james, text: 'when it comes to corporate synths, and questioning what makes a mind human.', direction: thoughtful}
 - name: list_neuromancer
-  backdrop: study
-  handheld: {sway: 0.25}
+  backdrop: server_aisle
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   set:
-  - {piece: timeline, id: strip, x: -390, y: 300, move: {to: -690, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: -390
+    y: 300
+    move: {to: -690, start: 0, dur: 0.4}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0
   lines:
-  - character: james
-    text: William Gibson's Neuromancer. An absolute cyberpunk classic.
-    direction: quick-fire, admiring
+  - {character: james, text: William Gibson's Neuromancer. An absolute cyberpunk classic., direction: 'quick-fire, admiring'}
 - name: list_data
-  backdrop: study
-  handheld: {sway: 0.25}
+  backdrop: spaceship
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
   set:
-  - {piece: timeline, id: strip, x: -690, y: 300, move: {to: -990, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: -690
+    y: 300
+    move: {to: -990, start: 0, dur: 0.4}
   cast:
-    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0
   lines:
-  - character: james
-    text: Data, from Star Trek, The Next Generation.
-    direction: quick-fire
+  - {character: james, text: 'Data, from Star Trek, The Next Generation.', direction: quick-fire}
 - name: list_red_dwarf
-  backdrop: study
+  backdrop: orbital
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: -990, y: 300, move: {to: -1290, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: -990
+    y: 300
+    move: {to: -1290, start: 0, dur: 0.4}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0
@@ -488,47 +708,58 @@ scenes:
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: -1290, y: 300, move: {to: -1590, start: 0, dur: 0.4}}
+  - piece: timeline
+    id: strip
+    x: -1290
+    y: 300
+    move: {to: -1590, start: 0, dur: 0.4}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0
   lines:
-  - character: james
-    text: The AIs in Brandon Sanderson's Skyward series.
-    direction: quick-fire
-  - character: james
-    text: Again, no spoilers. Just an incredible story about where artificial minds can go.
-    direction: enthusiastic, holding back
-    pause_after: 0.3
-  - character: james
-    text: And finally, saving the best for last...
-    direction: building, a drum roll in the voice
-    pause_after: 0.3
+  - {character: james, text: The AIs in Brandon Sanderson's Skyward series., direction: quick-fire}
+  - {character: james, text: 'Again, no spoilers. Just an incredible story about where artificial minds can go.', direction: 'enthusiastic,
+      holding back', pause_after: 0.3}
+  - {character: james, text: 'And finally, saving the best for last...', direction: 'building, a drum roll in the voice',
+    pause_after: 0.3}
 - name: list_skippy
+  backdrop: kitchen
+  handheld: {sway: 0.25}
+  set:
+  - piece: timeline
+    id: strip
+    x: -1590
+    y: 300
+    move: {to: -1890, start: 0, dur: 0.4}
+  cast:
+    james: {x: 330, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Skippy the Magnificent, from Craig Alanson''s ongoing Expeditionary Force series.', direction: 'delighted,
+      a big announcement'}
+  - {character: james, text: 'A brilliant, snarky beer-can of an AI. And trust me, it is hilarious.', direction: laughing
+      as he says it, pause_after: 0.4}
+- name: list_recommend
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: -1590, y: 300, move: {to: -1890, start: 0, dur: 0.4}}
+  - {piece: timeline, id: strip, x: -1890, y: 300}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0
   lines:
-  - character: james
-    text: Skippy the Magnificent, from Craig Alanson's ongoing Expeditionary Force series.
-    direction: delighted, a big announcement
-  - character: james
-    text: A brilliant, snarky beer-can of an AI. And trust me, it is hilarious.
-    direction: laughing as he says it
-    pause_after: 0.4
-  - character: james
-    text: I definitely recommend checking those out if you haven't already.
-    direction: warm, to camera
-    pause_after: 0.4
+  - {character: james, text: I definitely recommend checking those out if you haven't already., direction: 'warm, to camera',
+    pause_after: 0.4}
 - name: study_tease
   backdrop: study
   handheld: {sway: 0.25}
   set:
-  - {piece: timeline, id: strip, x: -1890, y: 300, move: {to: -2700, start: 0.2, dur: 0.8}}
+  - piece: timeline
+    id: strip
+    x: -1890
+    y: 300
+    move: {to: -2700, start: 0.2, dur: 0.8}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.5
@@ -549,4 +780,4 @@ scenes:
   lead_in: 0
   tail: 0
   lines:
-  - wait: 0.7
+  - {wait: 0.7}

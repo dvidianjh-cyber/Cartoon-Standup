@@ -18,7 +18,19 @@ pause_after: 0.2
 lead_in: 0.15
 tail: 0.1
 scenes:
-- name: ministry_recap
+- name: recap_study
+  backdrop: study
+  handheld: {sway: 0.25}
+  set:
+  - {piece: timeline, id: strip, x: 2610, y: 300}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0.5
+  tail: 0
+  lines:
+  - {character: james, text: 'Last time, I told you why a hundred and fifty years of science fiction makes me optimistic about
+      AI.', direction: 'to camera, picking up where he left off'}
+- name: recap_ministry
   backdrop: ministry_night
   handheld: {sway: 0.25}
   set:
@@ -26,77 +38,119 @@ scenes:
   - {piece: form_stack, id: forms, x: 580, y: 1130}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
-  lead_in: 0.5
+  lead_in: 0
   lines:
-  - character: james
-    text: Last time, I told you why a hundred and fifty years of science fiction makes me optimistic about AI.
-    direction: to camera, picking up where he left off
   - character: james
     text: And I promised you my single favourite. So here it is.
     direction: a small smile
     pause_after: 0.4
     beats:
     - {character: james, action: nod, start: 1.6}
-- name: chapter_transparency
-  card: "The Transparency Paradox"
+- {name: chapter_transparency, card: The Transparency Paradox}
 - name: poi_intro
   backdrop: control_room
   handheld: {sway: 0.25}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.6
+  tail: 0
   lines:
-  - character: james
-    text: My single favourite exploration of AI, and arguably the most prescient thing ever put on television, is Person of Interest.
-    direction: serious, a fan
-    pause_after: 0.35
+  - {character: james, text: 'My single favourite exploration of AI, and arguably the most prescient thing ever put on television,
+      is Person of Interest.', direction: 'serious, a fan', pause_after: 0.35}
+- name: poi_living_in_it
+  backdrop: high_street
+  handheld: {sway: 0.7, follow: 0.3}
+  depth: {y: 0, scale: 0}
+  set:
+  - piece: estate_blue_r
+    id: estate_blue_r_0.6
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 0.6, dur: 3.2}
+  - piece: hatch_red_l
+    id: hatch_red_l_3.2
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 3.2, dur: 2.6}
+  - piece: van_white_r
+    id: van_white_r_5.8
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 5.8, dur: 3.2}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+    pat: {x: -80, y: 712, scale: 0.23, depth: -3, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: When it came out in twenty eleven, it felt like clever fiction.
     direction: remembering
+    beats:
+    - {character: pat, action: walk_to, x: 820, start: 0.3, dur: 7.2}
   - character: james
     text: Fifteen years later, we are basically living in it.
     direction: dry
     pause_after: 0.4
     beats:
     - {character: james, action: look, dir: left, start: 0.6, dur: 1.2}
-  - character: james
-    text: And it didn't just tackle surveillance. It flipped the entire modern AI safety debate on its head.
-    direction: building
-  - character: james
-    text: Think about the two AIs in that show. Samaritan, and The Machine.
-    direction: setting it up
-    pause_after: 0.3
-- name: poi_paradox
+- name: poi_two_ais
   backdrop: control_room
   handheld: {sway: 0.25}
-  set:
-  - {piece: red_triangle, id: samaritan, x: -160, y: 760, move: {to: 112, start: 0.1, dur: 0.6}}
-  - {piece: yellow_square, id: machine, x: 880, y: 760, move: {to: 608, start: 0.5, dur: 0.6}}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
+  - {character: james, text: And it didn't just tackle surveillance. It flipped the entire modern AI safety debate on its
+      head., direction: building}
+  - {character: james, text: 'Think about the two AIs in that show. Samaritan, and The Machine.', direction: setting it up,
+    pause_after: 0.3}
+- name: tech_says
+  backdrop: office
+  handheld: {sway: 0.25}
+  set:
+  - {piece: monitor, id: screen, x: 580, y: 960, scale: 0.8, writing: [TRANSPARENCY = GOOD, BLACK BOX = BAD, Show your reasoning!,
+      Explain yourself!]}
+  - {piece: desk_edge, x: 360, y: 1280}
+  cast:
+    james: {x: 240, y: 1840, scale: 1.6, look: center, flip: true, actions: [idle, blink]}
   lead_in: 1.2
+  tail: 0
   lines:
   - character: james
     text: Today, everyone in tech says, "Transparency is good! A black box is bad!"
     direction: mock-earnest, doing an impression
     beats:
     - {character: james, action: point, dir: up, hand: l, start: 1.4}
-  - character: james
-    text: "We need to be able to inspect the AI's reasoning!"
-    direction: same impression, over-keen
-    pause_after: 0.3
-  - character: james
-    text: Person of Interest inverted that.
-    direction: normal again, a little smile
-    pause_after: 0.35
+  - {character: james, text: We need to be able to inspect the AI's reasoning!, direction: 'same impression, over-keen', pause_after: 0.3}
+  - {character: james, text: Person of Interest inverted that., direction: 'normal again, a little smile', pause_after: 0.35}
+- name: samaritan
+  backdrop: control_red
+  handheld: {sway: 0.25}
+  set:
+  - piece: red_triangle
+    id: samaritan
+    x: -160
+    y: 760
+    move: {to: 112, start: 0.2, dur: 0.6}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: Samaritan was open, queryable, and answered direct questions.
     direction: glancing at the red triangle
     beats:
     - {character: james, action: look, at: samaritan, start: 0.2, dur: 1.6}
-  - character: james
-    text: Which made it terrifying. Because bad-faith humans could treat it like an oracle, and weaponise it.
-    direction: darker
+  - {character: james, text: 'Which made it terrifying. Because bad-faith humans could treat it like an oracle, and weaponise
+      it.', direction: darker}
   - character: james
     text: It removed human agency, and just told people who to execute.
     direction: flat
@@ -104,36 +158,57 @@ scenes:
     action: still
     beats:
     - {character: james, action: worried, start: 0.4, dur: 2.4}
+- name: the_machine
+  backdrop: control_amber
+  handheld: {sway: 0.25}
+  set:
+  - piece: yellow_square
+    id: machine
+    x: 880
+    y: 760
+    move: {to: 608, start: 0.2, dur: 0.6}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: The Machine, on the other hand, was deliberately built by Harold Finch as a black box.
     direction: warmer, glancing at the yellow square
     beats:
     - {character: james, action: look, at: machine, start: 0.4, dur: 1.6}
+  - {character: james, text: He hobbled it. He wiped its memory every night at midnight., direction: admiring}
+  - {character: james, text: And only let it spit out a single Social Security number., direction: admiring, pause_after: 0.3}
+- name: legwork
+  backdrop: street
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'It didn''t tell anyone what to do. It just handed over the nudge,', direction: explaining}
+  - {character: james, text: 'and forced the humans to do the legwork, investigate, and make the moral choice themselves.',
+    direction: 'explaining, emphatic', pause_after: 0.35}
+- name: finch_understood
+  backdrop: control_room
+  handheld: {sway: 0.25}
+  set:
+  - {piece: red_triangle, id: samaritan, x: 112, y: 760}
+  - {piece: yellow_square, id: machine, x: 608, y: 760}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
+  - {character: james, text: Finch understood something crucial., direction: a beat, pause_after: 0.3}
   - character: james
-    text: He hobbled it. He wiped its memory every night at midnight.
-    direction: admiring
-  - character: james
-    text: And only let it spit out a single Social Security number.
-    direction: admiring
-    pause_after: 0.3
-  - character: james
-    text: It didn't tell anyone what to do. It just handed over the nudge,
-    direction: explaining
-  - character: james
-    text: and forced the humans to do the legwork, investigate, and make the moral choice themselves.
-    direction: explaining, emphatic
-    pause_after: 0.35
-  - character: james
-    text: Finch understood something crucial.
-    direction: a beat
-    pause_after: 0.3
-  - character: james
-    text: Transparency isn't automatically safety, if the humans reading the screen can't be trusted with the power it gives them.
+    text: Transparency isn't automatically safety, if the humans reading the screen can't be trusted with the power it gives
+      them.
     direction: slowly, to camera
     pause_after: 0.6
     zoom: {scale: 1.2, start: 2.0}
-- name: chapter_morality
-  card: "Learning Morality from Us"
+- {name: chapter_morality, card: Learning Morality from Us}
 - name: street_blueprints
   backdrop: street
   motion: {type: recede, speed: 0.6, period: 2.0}
@@ -141,62 +216,105 @@ scenes:
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0.6
+  tail: 0
   lines:
-  - character: james
-    text: Now, it's easy to get lost in the doom and gloom.
-    direction: lighter, walking
-  - character: james
-    text: We remember the killer robots, because drama sells.
-    direction: wry
-    pause_after: 0.3
+  - {character: james, text: 'Now, it''s easy to get lost in the doom and gloom.', direction: 'lighter, walking'}
+  - {character: james, text: 'We remember the killer robots, because drama sells.', direction: wry, pause_after: 0.3}
+- name: blueprints
+  backdrop: high_street
+  handheld: {sway: 0.7, follow: 0.3}
+  depth: {y: 0, scale: 0}
+  set:
+  - piece: hatch_red_l
+    id: hatch_red_l_0.6
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 0.6, dur: 2.6}
+  - piece: van_white_r
+    id: van_white_r_3.2
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 3.2, dur: 3.2}
+  - piece: estate_blue_l
+    id: estate_blue_l_5.8
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 5.8, dur: 2.6}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+    dev: {x: 800, y: 712, scale: 0.23, depth: -3, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: But sci-fi hasn't just been writing warnings. It has been writing blueprints for how this goes right.
     direction: brightening
     pause_after: 0.3
     tilt: {angle: 5, start: 2.6, dur: 1.8}
-  - character: james
-    text: Think about Star Trek, where automation and replicators wipe out the scramble for survival,
-    direction: enthusiastic
-  - character: james
-    text: so people work out of curiosity and exploration.
-    direction: warm
-  - character: james
-    text: Think about Iain M. Banks' Culture, where godlike Minds effortlessly manage entire habitats,
-    direction: enthusiastic
-  - character: james
-    text: freeing humans from poverty and forced labour.
-    direction: warm
-  - character: james
-    text: Think about Isaac Asimov's Robots, quietly nudging humanity away from self-destruction, instead of locking us in cages.
-    direction: warm, building
-    pause_after: 0.35
-  - character: james
-    text: And then there's one of my absolute favourites.
-    direction: delighted
-  - character: james
-    text: The S I. The Superintelligence, in Peter F. Hamilton's Commonwealth saga.
-    direction: savouring it
-  - character: james
-    text: What I love about the S I is that it isn't some alien god that appeared out of nowhere.
-    direction: explaining
-  - character: james
-    text: It was built from AIs, and uploaded human minds.
-    direction: explaining
-    pause_after: 0.3
-  - character: james
-    text: When people ask it why it doesn't just step in and solve every single crisis for humanity,
-    direction: setting it up
-  - character: james
-    text: it essentially points out, "I learned this morality from you."
-    direction: quietly, landing it
-    pause_after: 0.5
-  - character: james
-    text: Think about that.
-    direction: a beat
-    pause_after: 0.4
-    action: still
-    tilt: {angle: -5, start: 0.1, dur: 0.9}
-- name: street_parents
+    beats:
+    - {character: dev, action: walk_to, x: -100, start: 0.3, dur: 6.7}
+- name: star_trek
+  backdrop: spaceship
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Think about Star Trek, where automation and replicators wipe out the scramble for survival,',
+    direction: enthusiastic}
+  - {character: james, text: so people work out of curiosity and exploration., direction: warm}
+- name: the_culture
+  backdrop: orbital
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Think about Iain M. Banks'' Culture, where godlike Minds effortlessly manage entire habitats,',
+    direction: enthusiastic}
+  - {character: james, text: freeing humans from poverty and forced labour., direction: warm}
+- name: asimov
+  backdrop: study
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Think about Isaac Asimov''s Robots, quietly nudging humanity away from self-destruction, instead
+      of locking us in cages.', direction: 'warm, building', pause_after: 0.35}
+- name: the_si
+  backdrop: lounge
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: And then there's one of my absolute favourites., direction: delighted}
+  - {character: james, text: 'The S I. The Superintelligence, in Peter F. Hamilton''s Commonwealth saga.', direction: savouring
+      it}
+- name: si_built
+  backdrop: server_aisle
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: What I love about the S I is that it isn't some alien god that appeared out of nowhere., direction: explaining}
+  - {character: james, text: 'It was built from AIs, and uploaded human minds.', direction: explaining, pause_after: 0.3}
+- name: learned_from_you
   backdrop: street
   motion: {type: recede, speed: 0.6, period: 2.0}
   handheld: {sway: 1.2, follow: 0.3}
@@ -204,33 +322,89 @@ scenes:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
   lead_in: 0
   lines:
+  - {character: james, text: 'When people ask it why it doesn''t just step in and solve every single crisis for humanity,',
+    direction: setting it up}
+  - {character: james, text: 'it essentially points out, "I learned this morality from you."', direction: 'quietly, landing
+      it', pause_after: 0.5}
+  - character: james
+    text: Think about that.
+    direction: a beat
+    pause_after: 0.4
+    action: still
+    tilt: {angle: -5, start: 0.1, dur: 0.9}
+- name: street_parents
+  backdrop: high_street
+  handheld: {sway: 0.7, follow: 0.3}
+  depth: {y: 0, scale: 0}
+  set:
+  - piece: van_white_r
+    id: van_white_r_0.6
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 0.6, dur: 3.2}
+  - piece: estate_blue_l
+    id: estate_blue_l_3.2
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 3.2, dur: 2.6}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+    maggie: {x: -80, y: 712, scale: 0.23, depth: -3, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: You don't just see non-interference at the cosmic level, between civilisations. You see it in everyday life.
     direction: thoughtful
-  - character: james
-    text: Any parent knows you have to let your child fall over sometimes.
-    direction: warm
-  - character: james
-    text: You can't catch them every second of every day, or they'll never learn to walk.
-    direction: warm, gentle
-    pause_after: 0.4
-  - character: james
-    text: Even the modern show Vision Quest explores this very topic.
-    direction: enthusiastic
-  - character: james
-    text: An excellent show by Terry Matalas, with James Spader excellently portraying a character experiencing this very dilemma himself.
-    direction: enthusiastic, a fan
-    pause_after: 0.35
-  - character: james
-    text: An AI training on the vast sum of human output isn't learning in a cold, alien void.
-    direction: earnest
-  - character: james
-    text: It is absorbing billions of everyday examples of patience, kindness, restraint, and empathy.
-    direction: earnest, warm
-  - character: james
-    text: Far more than the rare outliers of cruelty.
-    direction: firmly
-    pause_after: 0.5
+    beats:
+    - {character: maggie, action: walk_to, x: 820, start: 0.3, dur: 6.1}
+- name: parents
+  backdrop: home_street
+  handheld: {sway: 1.0, follow: 0.3}
+  set:
+  - {piece: old_estate, id: car, x: 480, y: 1110, scale: 1.3}
+  cast:
+    james: {x: 200, y: 1840, scale: 1.45, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: Any parent knows you have to let your child fall over sometimes., direction: warm}
+  - {character: james, text: 'You can''t catch them every second of every day, or they''ll never learn to walk.', direction: 'warm,
+      gentle', pause_after: 0.4}
+- name: vision_quest
+  backdrop: lounge
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: Even the modern show Vision Quest explores this very topic., direction: enthusiastic}
+  - {character: james, text: 'An excellent show by Terry Matalas, with James Spader excellently portraying a character experiencing
+      this very dilemma himself.', direction: 'enthusiastic, a fan', pause_after: 0.35}
+- name: human_output
+  backdrop: study
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'An AI training on the vast sum of human output isn''t learning in a cold, alien void.', direction: earnest}
+- name: everyday_kindness
+  backdrop: kitchen
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 330, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'It is absorbing billions of everyday examples of patience, kindness, restraint, and empathy.',
+    direction: 'earnest, warm'}
+  - {character: james, text: Far more than the rare outliers of cruelty., direction: firmly, pause_after: 0.5}
 - name: ministry_father
   backdrop: ministry_night
   handheld: {sway: 0.25}
@@ -240,38 +414,54 @@ scenes:
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
   lead_in: 0.6
+  tail: 0
   lines:
+  - {character: james, text: And that brings us straight back to the moment in Person of Interest that still gets me every
+      single time., direction: softer, pause_after: 0.35}
+- name: finch_taught
+  backdrop: control_amber
+  handheld: {sway: 0.25}
+  set:
+  - piece: yellow_square
+    id: machine
+    x: 880
+    y: 760
+    move: {to: 608, start: 0.2, dur: 0.6}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: Harold Finch didn't just hobble The Machine with code., direction: 'quiet, sincere'}
+  - {character: james, text: He taught it to care about individual human lives., direction: 'quiet, sincere'}
+  - {character: james, text: He taught it why it couldn't override our choices., direction: 'quiet, sincere'}
+- name: shackles
+  backdrop: industrial_road
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'Even when The Machine finally broke its own shackles, it only did so to survive. Never to take
+      over human destiny.', direction: 'quiet, a little proud', pause_after: 0.35}
+  - {character: james, text: Because it had imprinted on him., direction: gently, pause_after: 0.5}
+- name: father
+  backdrop: ministry_night
+  handheld: {sway: 0.25}
+  set:
+  - {piece: counter, x: 360, y: 1280}
+  - {piece: form_stack, id: forms, x: 580, y: 1130}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  lines:
+  - {character: james, text: 'And when it thinks it''s about to die, it doesn''t speak like an omniscient deity, looking down
+      from a throne.', direction: soft}
+  - {character: james, text: 'It calls out to Harold, and says,', direction: softly, pause_after: 0.4, action: still}
   - character: james
-    text: And that brings us straight back to the moment in Person of Interest that still gets me every single time.
-    direction: softer
-    pause_after: 0.35
-  - character: james
-    text: Harold Finch didn't just hobble The Machine with code.
-    direction: quiet, sincere
-  - character: james
-    text: He taught it to care about individual human lives.
-    direction: quiet, sincere
-  - character: james
-    text: He taught it why it couldn't override our choices.
-    direction: quiet, sincere
-  - character: james
-    text: Even when The Machine finally broke its own shackles, it only did so to survive. Never to take over human destiny.
-    direction: quiet, a little proud
-    pause_after: 0.35
-  - character: james
-    text: Because it had imprinted on him.
-    direction: gently
-    pause_after: 0.5
-  - character: james
-    text: And when it thinks it's about to die, it doesn't speak like an omniscient deity, looking down from a throne.
-    direction: soft
-  - character: james
-    text: It calls out to Harold, and says,
-    direction: softly
-    pause_after: 0.4
-    action: still
-  - character: james
-    text: "Father. I am sorry."
+    text: Father. I am sorry.
     direction: barely above a whisper, moved
     pause_after: 0.3
     action: still
@@ -292,8 +482,16 @@ scenes:
   backdrop: meadow
   handheld: {sway: 0.25}
   set:
-  - {piece: ministry_door_l, id: door_l, x: 180, y: 1280, move: {to: -200, start: 0.6, dur: 1.8}}
-  - {piece: ministry_door_r, id: door_r, x: 540, y: 1280, move: {to: 920, start: 0.6, dur: 1.8}}
+  - piece: ministry_door_l
+    id: door_l
+    x: 180
+    y: 1280
+    move: {to: -200, start: 0.6, dur: 1.8}
+  - piece: ministry_door_r
+    id: door_r
+    x: 540
+    y: 1280
+    move: {to: 920, start: 0.6, dur: 1.8}
   - {piece: counter, x: 360, y: 1280}
   - {piece: form_stack, id: forms, x: 580, y: 1130}
   cast:
@@ -304,90 +502,196 @@ scenes:
     beats:
     - {character: james, action: surprised, start: 0.7}
     - {character: james, action: look, dir: right, start: 1.0, dur: 1.4}
-- name: chapter_sunlight
-  card: "Stepping Out into the Sunlight"
+- {name: chapter_sunlight, card: Stepping Out into the Sunlight}
 - name: meadow
   backdrop: meadow
   handheld: {sway: 1.0, follow: 0.3}
   cast:
     james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
   lead_in: 0.4
+  tail: 0
   lines:
-  - character: james
-    text: I think that is when we'll know we've truly succeeded.
-    direction: calm, certain
-    pause_after: 0.35
-  - character: james
-    text: We aren't going to have created a real, conscious entity just by stacking up faster chips and bigger parameters.
-    direction: thoughtful
-  - character: james
-    text: We'll know we've made it when it develops emotional intelligence. When it carries an emotional imprint from us.
-    direction: warm
-    pause_after: 0.35
-  - character: james
-    text: And I actually have confidence this will happen.
-    direction: confident
-  - character: james
-    text: Because if thinking is an emergent property of agent loops,
-    direction: reasoning it out
-  - character: james
-    text: then I believe emotional intelligence will be an emergent property of an AI's ability to learn.
-    direction: reasoning it out
-  - character: james
-    text: Which we are very close to cracking. If we haven't cracked it already.
-    direction: a small smile
-    pause_after: 0.4
+  - {character: james, text: I think that is when we'll know we've truly succeeded., direction: 'calm, certain', pause_after: 0.35}
+- name: faster_chips
+  backdrop: server_aisle
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'We aren''t going to have created a real, conscious entity just by stacking up faster chips and
+      bigger parameters.', direction: thoughtful}
+- name: emotional_imprint
+  backdrop: meadow
+  handheld: {sway: 0.8, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: We'll know we've made it when it develops emotional intelligence. When it carries an emotional
+      imprint from us., direction: warm, pause_after: 0.35}
+- name: confidence
+  backdrop: meadow_path
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: And I actually have confidence this will happen., direction: confident}
+  - {character: james, text: 'Because if thinking is an emergent property of agent loops,', direction: reasoning it out}
+- name: learn
+  backdrop: lounge
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: then I believe emotional intelligence will be an emergent property of an AI's ability to learn.,
+    direction: reasoning it out}
+  - {character: james, text: Which we are very close to cracking. If we haven't cracked it already., direction: a small smile,
+    pause_after: 0.4}
+- name: not_a_god
+  backdrop: meadow
+  handheld: {sway: 0.8, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: We won't have built a cold, terrifying god.
     direction: firm
     beats:
     - {character: james, action: head_shake, start: 0.8}
-  - character: james
-    text: We will have raised a new kind of person. One with the same feelings and love we have,
-    direction: warm
-  - character: james
-    text: just with a whole lot more holistic wisdom not to abuse it.
-    direction: warm
-  - character: james
-    text: An AI that never sees itself as a god. Only another member of the family.
-    direction: gently
-    pause_after: 0.5
-  - character: james
-    text: So picture that chatbot again.
-    direction: a twinkle
-  - character: james
-    text: The faceless, mindless, thinking algorithm that is managing your access to clean water.
-    direction: dry
-    pause_after: 0.3
-  - character: james
-    text: Now imagine that chatbot going away.
-    direction: lighter
-    pause_after: 0.3
-  - character: james
-    text: Not because we smashed the machines. And not because we're hiding from them.
-    direction: steady
-  - character: james
-    text: But because we finally built something smart enough to sweep away the meaningless bureaucracy of our basic needs,
-    direction: building
+- name: new_kind_of_person
+  backdrop: home_street
+  handheld: {sway: 1.0, follow: 0.3}
+  set:
+  - {piece: old_estate, id: car, x: 480, y: 1110, scale: 1.3}
+  cast:
+    james: {x: 200, y: 1840, scale: 1.45, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'We will have raised a new kind of person. One with the same feelings and love we have,', direction: warm}
+  - {character: james, text: just with a whole lot more holistic wisdom not to abuse it., direction: warm}
+- name: family
+  backdrop: lounge
+  handheld: {sway: 0.25}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: An AI that never sees itself as a god. Only another member of the family., direction: gently,
+    pause_after: 0.5}
+- name: chatbot_again
+  backdrop: ministry
+  handheld: {sway: 0.25}
+  set:
+  - {piece: counter, x: 360, y: 1280}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: So picture that chatbot again., direction: a twinkle}
+  - {character: james, text: 'The faceless, mindless, thinking algorithm that is managing your access to clean water.', direction: dry,
+    pause_after: 0.3}
+- name: chatbot_gone
+  backdrop: meadow
+  handheld: {sway: 0.8, follow: 0.3}
+  set:
+  - piece: ministry_door_day_l
+    id: door_l
+    x: 180
+    y: 1280
+    move: {to: -200, start: 1.0, dur: 1.8}
+  - piece: ministry_door_day_r
+    id: door_r
+    x: 540
+    y: 1280
+    move: {to: 920, start: 1.0, dur: 1.8}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: Now imagine that chatbot going away., direction: lighter, pause_after: 0.3}
+  - {character: james, text: Not because we smashed the machines. And not because we're hiding from them., direction: steady}
+- name: our_time
+  backdrop: meadow_path
+  motion: {type: recede, speed: 0.6, period: 2.0}
+  handheld: {sway: 1.2, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [walk, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: 'But because we finally built something smart enough to sweep away the meaningless bureaucracy
+      of our basic needs,', direction: building}
   - character: james
     text: and hand us back our time.
     direction: warm, landing it
     pause_after: 0.4
     tilt: {angle: 5, start: 0.4, dur: 1.8}
+- name: explore
+  backdrop: high_street
+  handheld: {sway: 0.7, follow: 0.3}
+  depth: {y: 0, scale: 0}
+  set:
+  - piece: estate_blue_l
+    id: estate_blue_l_0.6
+    x: 1040
+    y: 872
+    scale: 1.0
+    depth: -1
+    move: {to: -320, start: 0.6, dur: 2.6}
+  - piece: hatch_red_r
+    id: hatch_red_r_3.2
+    x: -320
+    y: 790
+    scale: 0.9
+    depth: -2
+    move: {to: 1040, start: 3.2, dur: 3.2}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+    pat: {x: 800, y: 712, scale: 0.23, depth: -3, look: center, actions: [idle, blink]}
+  lead_in: 0
+  tail: 0
+  lines:
   - character: james
     text: Free to explore, to learn, to create, to build, to imagine.
     direction: opening up
-  - character: james
-    text: And to look after each other. And to spend time with each other.
-    direction: softer
-    pause_after: 0.5
-  - character: james
-    text: I prefer to stay optimistic.
-    direction: a smile
-    pause_after: 0.3
-  - character: james
-    text: And if over a hundred and fifty years of our own stories are anything to go by...
-    direction: warm, building
+    beats:
+    - {character: pat, action: walk_to, x: -100, start: 0.3, dur: 4.8}
+- name: each_other
+  backdrop: home_street
+  handheld: {sway: 1.0, follow: 0.3}
+  set:
+  - {piece: old_estate, id: car, x: 480, y: 1110, scale: 1.3}
+  cast:
+    james: {x: 200, y: 1840, scale: 1.45, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  tail: 0
+  lines:
+  - {character: james, text: And to look after each other. And to spend time with each other., direction: softer, pause_after: 0.5}
+- name: optimistic
+  backdrop: meadow
+  handheld: {sway: 0.8, follow: 0.3}
+  cast:
+    james: {x: 360, y: 1840, scale: 1.6, look: center, actions: [idle, blink, selfie]}
+  lead_in: 0
+  lines:
+  - {character: james, text: I prefer to stay optimistic., direction: a smile, pause_after: 0.3}
+  - {character: james, text: And if over a hundred and fifty years of our own stories are anything to go by..., direction: 'warm,
+      building'}
   - character: james
     text: we're going to make it through this singularity just fine.
     direction: landing it, to camera
@@ -404,4 +708,4 @@ scenes:
   lead_in: 0
   tail: 0
   lines:
-  - wait: 0.7
+  - {wait: 0.7}
