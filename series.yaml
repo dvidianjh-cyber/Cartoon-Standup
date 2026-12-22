@@ -6,6 +6,7 @@ format: portrait   # filmed on a phone: 720x1280 (landscape | portrait | square)
 # YouTube (CartoonEngine tools/youtube_publish.py, skill publish-youtube)
 youtube:
   channel_id: UCZk1QXw3swSkfTrSsV8UHFA   # The Daily Standup Sketch
+  playlist_id: PLQcOBrFWIrT4             # Vlog (private playlist)
   privacy: private             # James makes each episode public in YouTube Studio
   made_for_kids: false
   synthetic_media: false       # cut-out cartoon with TTS voices, not realistic AI content
