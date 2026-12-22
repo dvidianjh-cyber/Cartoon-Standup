@@ -12,6 +12,11 @@
 episode: ep02
 title: 12 Months of AI
 display_title: 12 Months of AI
+youtube:
+  title: "12 Months of AI | Rendered Rants ep02"
+  description: |
+    James, in the bath, explains how a year with an AI agent rewired his day: a car that becomes a mobile strategy room, email chains boiled down to three bullet points, flyers designed while the kettle boils, factory-game routing sorted, and finally someone to talk quantum physics with in the bath.
+  tags: [AI, AI agent, productivity]
 fps: 30
 audio_pad: 0.05
 pause_after: 0.2

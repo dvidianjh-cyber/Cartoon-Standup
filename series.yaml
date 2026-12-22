@@ -13,5 +13,5 @@ youtube:
   category: 1                  # Film & Animation
   language: en
   tags: [Rendered Rants, cartoon, animation, vlog]
-  title_format: "{title} | {show} {episode}"
+  title_format: "{title}"       # each episode's youtube: title carries "| Rendered Rants epNN"
   timezone: Europe/London
