@@ -10,7 +10,7 @@
       "index": 0,
       "name": "ministry_open",
       "from": 90,
-      "durationInFrames": 1893,
+      "durationInFrames": 298,
       "backdrop": {
         "src": "backdrops/ministry/backdrop.svg",
         "width": 720.0,
@@ -43,16 +43,6 @@
             "x0": 980.0,
             "x1": 580.0
           }
-        }
-      ],
-      "zooms": [
-        {
-          "from": 1866,
-          "durationInFrames": 72,
-          "scale": 1.25,
-          "ramp": 8,
-          "x": 360.0,
-          "y": 565.6
         }
       ],
       "depthStep": {
@@ -265,47 +255,432 @@
           "params": {},
           "from": 341,
           "durationInFrames": 36
-        },
-        {
-          "character": "james",
-          "action": "look",
-          "params": {
-            "dir": "right"
-          },
-          "from": 1048,
-          "durationInFrames": 48
-        },
-        {
-          "character": "james",
-          "action": "head_shake",
-          "params": {},
-          "from": 1204,
-          "durationInFrames": 36
-        },
-        {
-          "character": "james",
-          "action": "look",
-          "params": {
-            "dir": "left"
-          },
-          "from": 1652,
-          "durationInFrames": 42
-        },
-        {
-          "character": "james",
-          "action": "shrug",
-          "params": {},
-          "from": 1959,
-          "durationInFrames": 42
         }
       ],
       "ink": []
     },
     {
       "index": 1,
-      "name": "ministry_turn",
-      "from": 1983,
-      "durationInFrames": 374,
+      "name": "home_close",
+      "from": 388,
+      "durationInFrames": 279,
+      "backdrop": {
+        "src": "backdrops/home_street/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "car",
+          "piece": "old_estate",
+          "src": "sets/old_estate/piece.svg",
+          "x": 480,
+          "y": 1110,
+          "width": 754.0,
+          "height": 299.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.0,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 200,
+          "y": 1840,
+          "scale": 1.45,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 2,
+      "name": "queue",
+      "from": 667,
+      "durationInFrames": 363,
+      "backdrop": {
+        "src": "backdrops/waiting_room/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 3,
+      "name": "ministry_clerk",
+      "from": 1030,
+      "durationInFrames": 225,
       "backdrop": {
         "src": "backdrops/ministry/backdrop.svg",
         "width": 720.0,
@@ -331,13 +706,7 @@
           "y": 1130,
           "width": 220.0,
           "height": 470.0,
-          "layer": "front",
-          "move": {
-            "from": 1989,
-            "durationInFrames": 15,
-            "x0": 580.0,
-            "x1": 980.0
-          }
+          "layer": "front"
         }
       ],
       "depthStep": {
@@ -529,6 +898,1151 @@
       "beats": [
         {
           "character": "james",
+          "action": "look",
+          "params": {
+            "dir": "right"
+          },
+          "from": 1048,
+          "durationInFrames": 48
+        },
+        {
+          "character": "james",
+          "action": "head_shake",
+          "params": {},
+          "from": 1204,
+          "durationInFrames": 36
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 4,
+      "name": "lounge_brazil",
+      "from": 1255,
+      "durationInFrames": 385,
+      "backdrop": {
+        "src": "backdrops/lounge/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 5,
+      "name": "cloud_servers",
+      "from": 1640,
+      "durationInFrames": 87,
+      "backdrop": {
+        "src": "backdrops/server_aisle/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
+      },
+      "set": [],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
+        {
+          "character": "james",
+          "action": "look",
+          "params": {
+            "dir": "left"
+          },
+          "from": 1652,
+          "durationInFrames": 42
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 6,
+      "name": "ministry_tubes",
+      "from": 1727,
+      "durationInFrames": 256,
+      "backdrop": {
+        "src": "backdrops/ministry/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "counter",
+          "piece": "counter",
+          "src": "sets/counter/piece.svg",
+          "x": 360,
+          "y": 1280,
+          "width": 720.0,
+          "height": 240.0,
+          "layer": "front"
+        },
+        {
+          "id": "forms",
+          "piece": "form_stack",
+          "src": "sets/form_stack/piece.svg",
+          "x": 580,
+          "y": 1130,
+          "width": 220.0,
+          "height": 470.0,
+          "layer": "front"
+        }
+      ],
+      "zooms": [
+        {
+          "from": 1866,
+          "durationInFrames": 72,
+          "scale": 1.25,
+          "ramp": 8,
+          "x": 360.0,
+          "y": 565.6
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
+        {
+          "character": "james",
+          "action": "shrug",
+          "params": {},
+          "from": 1959,
+          "durationInFrames": 42
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 7,
+      "name": "high_street_optimist",
+      "from": 1983,
+      "durationInFrames": 374,
+      "backdrop": {
+        "src": "backdrops/high_street/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "estate_blue_r_0.6",
+          "piece": "estate_blue_r",
+          "src": "sets/estate_blue_r/piece.svg",
+          "x": -320,
+          "y": 790,
+          "width": 468.0,
+          "height": 180.0,
+          "layer": "back",
+          "depth": -2.0,
+          "move": {
+            "from": 2001,
+            "durationInFrames": 96,
+            "x0": -320.0,
+            "x1": 1040.0
+          }
+        },
+        {
+          "id": "hatch_red_l_3.2",
+          "piece": "hatch_red_l",
+          "src": "sets/hatch_red_l/piece.svg",
+          "x": 1040,
+          "y": 872,
+          "width": 520.0,
+          "height": 200.0,
+          "layer": "back",
+          "depth": -1.0,
+          "move": {
+            "from": 2079,
+            "durationInFrames": 78,
+            "x0": 1040.0,
+            "x1": -320.0
+          }
+        },
+        {
+          "id": "van_white_r_5.8",
+          "piece": "van_white_r",
+          "src": "sets/van_white_r/piece.svg",
+          "x": -320,
+          "y": 790,
+          "width": 468.0,
+          "height": 180.0,
+          "layer": "back",
+          "depth": -2.0,
+          "move": {
+            "from": 2157,
+            "durationInFrames": 96,
+            "x0": -320.0,
+            "x1": 1040.0
+          }
+        },
+        {
+          "id": "estate_blue_l_8.4",
+          "piece": "estate_blue_l",
+          "src": "sets/estate_blue_l/piece.svg",
+          "x": 1040,
+          "y": 872,
+          "width": 520.0,
+          "height": 200.0,
+          "layer": "back",
+          "depth": -1.0,
+          "move": {
+            "from": 2235,
+            "durationInFrames": 78,
+            "x0": 1040.0,
+            "x1": -320.0
+          }
+        }
+      ],
+      "depthStep": {
+        "y": 0.0,
+        "scale": 0.0
+      },
+      "handheld": {
+        "sway": 0.7,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        },
+        {
+          "id": "pat",
+          "puppet": "characters/pat/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": -80,
+          "y": 712,
+          "scale": 0.23,
+          "flip": false,
+          "depth": -3.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
+        {
+          "character": "pat",
+          "action": "walk_to",
+          "params": {
+            "x": 820.0,
+            "depth": -3.0,
+            "flip": true
+          },
+          "from": 2016,
+          "durationInFrames": 270
+        },
+        {
+          "character": "james",
           "action": "nod",
           "params": {},
           "from": 2301,
@@ -538,7 +2052,7 @@
       "ink": []
     },
     {
-      "index": 2,
+      "index": 8,
       "name": "study_intro",
       "from": 2357,
       "durationInFrames": 453,
@@ -747,10 +2261,10 @@
       "ink": []
     },
     {
-      "index": 3,
+      "index": 9,
       "name": "study_phone",
       "from": 2810,
-      "durationInFrames": 322,
+      "durationInFrames": 89,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -967,7 +2481,230 @@
           },
           "from": 2813,
           "durationInFrames": 80
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 10,
+      "name": "office_video",
+      "from": 2899,
+      "durationInFrames": 89,
+      "backdrop": {
+        "src": "backdrops/office/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "screen",
+          "piece": "monitor",
+          "src": "sets/monitor/piece.svg",
+          "x": 580,
+          "y": 960,
+          "width": 240.0,
+          "height": 224.0,
+          "layer": "back"
         },
+        {
+          "id": "desk_edge",
+          "piece": "desk_edge",
+          "src": "sets/desk_edge/piece.svg",
+          "x": 360,
+          "y": 1280,
+          "width": 720.0,
+          "height": 240.0,
+          "layer": "front"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 240,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": true,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
         {
           "character": "james",
           "action": "carry",
@@ -976,7 +2713,260 @@
           },
           "from": 2899,
           "durationInFrames": 83
+        }
+      ],
+      "ink": [
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 783.2,
+          "size": 15.200000000000001,
+          "text": "VIDEO CALL (9 people)",
+          "color": "#1b1b1b"
         },
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 808.8,
+          "size": 15.200000000000001,
+          "text": "You're on mute, Dave",
+          "color": "#1b1b1b"
+        },
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 834.4,
+          "size": 15.200000000000001,
+          "text": "Can everyone see my",
+          "color": "#1b1b1b"
+        },
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 860.0,
+          "size": 15.200000000000001,
+          "text": "screen?",
+          "color": "#1b1b1b"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "kitchen_translator",
+      "from": 2988,
+      "durationInFrames": 144,
+      "backdrop": {
+        "src": "backdrops/kitchen/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 330,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {
+            "l": {
+              "name": "phone",
+              "src": "props/phone/prop.svg",
+              "grip": [
+                16,
+                42
+              ],
+              "use": [
+                16,
+                8
+              ],
+              "scale": 1.5
+            }
+          }
+        }
+      ],
+      "beats": [
         {
           "character": "james",
           "action": "carry",
@@ -990,10 +2980,365 @@
       "ink": []
     },
     {
-      "index": 4,
-      "name": "study_jetpack",
+      "index": 12,
+      "name": "street_jetpack",
       "from": 3132,
-      "durationInFrames": 827,
+      "durationInFrames": 245,
+      "backdrop": {
+        "src": "backdrops/street/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.3,
+          "period": 2.0,
+          "sync": true,
+          "sprites": [
+            {
+              "src": "backdrops/street/lamp.svg",
+              "width": 160.0,
+              "height": 800.0,
+              "x": -360.0,
+              "y": 336.0,
+              "anchor": "bottom",
+              "count": 4,
+              "near": 0.35,
+              "far": 9.79,
+              "phase": 0.0,
+              "speed": 1.0,
+              "flat": false,
+              "flip": false
+            },
+            {
+              "src": "backdrops/street/lamp.svg",
+              "width": 160.0,
+              "height": 800.0,
+              "x": 360.0,
+              "y": 336.0,
+              "anchor": "bottom",
+              "count": 4,
+              "near": 0.35,
+              "far": 9.79,
+              "phase": 0.0,
+              "speed": 1.0,
+              "flat": false,
+              "flip": true
+            },
+            {
+              "src": "backdrops/street/tree.svg",
+              "width": 320.0,
+              "height": 720.0,
+              "x": -480.0,
+              "y": 336.0,
+              "anchor": "bottom",
+              "count": 4,
+              "near": 0.35,
+              "far": 9.79,
+              "phase": 0.5,
+              "speed": 1.0,
+              "flat": false,
+              "flip": false
+            },
+            {
+              "src": "backdrops/street/tree.svg",
+              "width": 320.0,
+              "height": 720.0,
+              "x": 480.0,
+              "y": 336.0,
+              "anchor": "bottom",
+              "count": 4,
+              "near": 0.35,
+              "far": 9.79,
+              "phase": 0.5,
+              "speed": 1.0,
+              "flat": false,
+              "flip": true
+            },
+            {
+              "src": "backdrops/street/bin.svg",
+              "width": 96.0,
+              "height": 160.0,
+              "x": -576.0,
+              "y": 336.0,
+              "anchor": "bottom",
+              "count": 4,
+              "near": 0.35,
+              "far": 9.79,
+              "phase": 0.2,
+              "speed": 1.0,
+              "flat": false,
+              "flip": false
+            },
+            {
+              "src": "backdrops/street/car.svg",
+              "width": 336.0,
+              "height": 240.0,
+              "x": 240.0,
+              "y": 347.2,
+              "anchor": "bottom",
+              "count": 5,
+              "near": 0.1957,
+              "far": 12.59,
+              "phase": 0.16,
+              "speed": 1.0,
+              "flat": false,
+              "flip": false
+            },
+            {
+              "src": "backdrops/street/car2.svg",
+              "width": 336.0,
+              "height": 240.0,
+              "x": -240.0,
+              "y": 347.2,
+              "anchor": "bottom",
+              "count": 5,
+              "near": 0.1957,
+              "far": 12.59,
+              "phase": 0.08,
+              "speed": 1.0,
+              "flat": false,
+              "flip": false
+            },
+            {
+              "src": "backdrops/street/dash.svg",
+              "width": 14.4,
+              "height": 176.0,
+              "x": 0.0,
+              "y": 347.2,
+              "anchor": "top",
+              "count": 12,
+              "near": 0.6,
+              "far": 7.3,
+              "phase": 0.0,
+              "speed": 1.0,
+              "flat": true,
+              "flip": false
+            }
+          ]
+        }
+      },
+      "set": [],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
+        {
+          "character": "james",
+          "action": "look",
+          "params": {
+            "dir": "up"
+          },
+          "from": 3281,
+          "durationInFrames": 42
+        },
+        {
+          "character": "james",
+          "action": "shrug",
+          "params": {},
+          "from": 3287,
+          "durationInFrames": 42
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 13,
+      "name": "study_thought_experiment",
+      "from": 3377,
+      "durationInFrames": 247,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -1187,28 +3532,228 @@
           "hold": {}
         }
       ],
-      "beats": [
-        {
-          "character": "james",
-          "action": "look",
-          "params": {
-            "dir": "up"
-          },
-          "from": 3281,
-          "durationInFrames": 42
-        },
-        {
-          "character": "james",
-          "action": "shrug",
-          "params": {},
-          "from": 3287,
-          "durationInFrames": 42
-        }
-      ],
+      "beats": [],
       "ink": []
     },
     {
-      "index": 6,
+      "index": 14,
+      "name": "spaceship_worst_case",
+      "from": 3624,
+      "durationInFrames": 335,
+      "backdrop": {
+        "src": "backdrops/spaceship/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
+      },
+      "set": [],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 16,
       "name": "timeline_in",
       "from": 4034,
       "durationInFrames": 240,
@@ -1434,10 +3979,10 @@
       "ink": []
     },
     {
-      "index": 7,
+      "index": 17,
       "name": "t1872",
       "from": 4274,
-      "durationInFrames": 552,
+      "durationInFrames": 259,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -1454,16 +3999,6 @@
           "width": 4800.0,
           "height": 250.0,
           "layer": "back"
-        }
-      ],
-      "zooms": [
-        {
-          "from": 4736,
-          "durationInFrames": 75,
-          "scale": 1.15,
-          "ramp": 8,
-          "x": 360.0,
-          "y": 565.6
         }
       ],
       "depthStep": {
@@ -1656,10 +4191,248 @@
       "ink": []
     },
     {
-      "index": 8,
+      "index": 18,
+      "name": "t1872_machines",
+      "from": 4533,
+      "durationInFrames": 293,
+      "backdrop": {
+        "src": "backdrops/server_aisle/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 2610,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "zooms": [
+        {
+          "from": 4736,
+          "durationInFrames": 75,
+          "scale": 1.15,
+          "ramp": 8,
+          "x": 360.0,
+          "y": 565.6
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 19,
       "name": "t1909",
       "from": 4826,
-      "durationInFrames": 680,
+      "durationInFrames": 155,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -1691,13 +4464,7 @@
       "handheld": {
         "sway": 0.25,
         "follow": 0.25,
-        "tilts": [
-          {
-            "from": 5459,
-            "durationInFrames": 30,
-            "angle": -5.0
-          }
-        ]
+        "tilts": []
       },
       "cast": [
         {
@@ -1876,6 +4643,503 @@
           "hold": {}
         }
       ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 20,
+      "name": "t1909_cubicle",
+      "from": 4981,
+      "durationInFrames": 279,
+      "backdrop": {
+        "src": "backdrops/office/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "screen",
+          "piece": "monitor",
+          "src": "sets/monitor/piece.svg",
+          "x": 580,
+          "y": 960,
+          "width": 240.0,
+          "height": 224.0,
+          "layer": "back"
+        },
+        {
+          "id": "desk_edge",
+          "piece": "desk_edge",
+          "src": "sets/desk_edge/piece.svg",
+          "x": 360,
+          "y": 1280,
+          "width": 720.0,
+          "height": 240.0,
+          "layer": "front"
+        },
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 2310,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 240,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": true,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": [
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 783.2,
+          "size": 15.200000000000001,
+          "text": "WORKING FROM HOME",
+          "color": "#1b1b1b"
+        },
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 808.8,
+          "size": 15.200000000000001,
+          "text": "Day 1,247",
+          "color": "#1b1b1b"
+        },
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 834.4,
+          "size": 15.200000000000001,
+          "text": "Groceries: delivered",
+          "color": "#1b1b1b"
+        },
+        {
+          "beat": -1,
+          "board": "screen",
+          "x": 474.4,
+          "y": 860.0,
+          "size": 15.200000000000001,
+          "text": "Lunch: delivered",
+          "color": "#1b1b1b"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "t1909_alone",
+      "from": 5260,
+      "durationInFrames": 246,
+      "backdrop": {
+        "src": "backdrops/gaming_den/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "game",
+          "piece": "game_screen",
+          "src": "sets/game_screen/piece.svg",
+          "x": 585,
+          "y": 1015,
+          "width": 255.0,
+          "height": 222.0,
+          "layer": "back"
+        },
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 2310,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": [
+          {
+            "from": 5459,
+            "durationInFrames": 30,
+            "angle": -5.0
+          }
+        ]
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 270,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": true,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
       "beats": [
         {
           "character": "james",
@@ -1890,10 +5154,10 @@
       "ink": []
     },
     {
-      "index": 9,
+      "index": 22,
       "name": "t1965",
       "from": 5506,
-      "durationInFrames": 868,
+      "durationInFrames": 147,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -2104,22 +5368,230 @@
           "hold": {}
         }
       ],
-      "beats": [
-        {
-          "character": "james",
-          "action": "nod",
-          "params": {},
-          "from": 6258,
-          "durationInFrames": 36
-        }
-      ],
+      "beats": [],
       "ink": []
     },
     {
-      "index": 10,
-      "name": "t1968",
-      "from": 6374,
-      "durationInFrames": 579,
+      "index": 23,
+      "name": "t1965_desert",
+      "from": 5653,
+      "durationInFrames": 467,
+      "backdrop": {
+        "src": "backdrops/desert/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 2010,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.8,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 24,
+      "name": "t1965_spoilers",
+      "from": 6120,
+      "durationInFrames": 254,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -2135,13 +5607,7 @@
           "y": 300,
           "width": 4800.0,
           "height": 250.0,
-          "layer": "back",
-          "move": {
-            "from": 6374,
-            "durationInFrames": 18,
-            "x0": 2010.0,
-            "x1": 1710.0
-          }
+          "layer": "back"
         }
       ],
       "depthStep": {
@@ -2333,11 +5799,466 @@
       "beats": [
         {
           "character": "james",
+          "action": "nod",
+          "params": {},
+          "from": 6258,
+          "durationInFrames": 36
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 25,
+      "name": "t1968",
+      "from": 6374,
+      "durationInFrames": 414,
+      "backdrop": {
+        "src": "backdrops/spaceship/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 2010,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back",
+          "move": {
+            "from": 6374,
+            "durationInFrames": 18,
+            "x0": 2010.0,
+            "x1": 1710.0
+          }
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
+        {
+          "character": "james",
           "action": "head_shake",
           "params": {},
           "from": 6527,
           "durationInFrames": 36
-        },
+        }
+      ],
+      "ink": []
+    },
+    {
+      "index": 26,
+      "name": "t1968_alignment",
+      "from": 6788,
+      "durationInFrames": 165,
+      "backdrop": {
+        "src": "backdrops/study/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 1710,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [
         {
           "character": "james",
           "action": "nod",
@@ -2349,15 +6270,27 @@
       "ink": []
     },
     {
-      "index": 11,
+      "index": 27,
       "name": "t1984",
       "from": 6953,
-      "durationInFrames": 514,
+      "durationInFrames": 247,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/industrial_road/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
-        "scroll": 0.0
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.197,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
       },
       "set": [
         {
@@ -2374,6 +6307,456 @@
             "durationInFrames": 18,
             "x0": 1710.0,
             "x1": 1410.0
+          }
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 28,
+      "name": "t1984_plug",
+      "from": 7200,
+      "durationInFrames": 267,
+      "backdrop": {
+        "src": "backdrops/server_aisle/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 1410,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 29,
+      "name": "t1999",
+      "from": 7467,
+      "durationInFrames": 109,
+      "backdrop": {
+        "src": "backdrops/study/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 1410,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back",
+          "move": {
+            "from": 7467,
+            "durationInFrames": 18,
+            "x0": 1410.0,
+            "x1": 1110.0
           }
         }
       ],
@@ -2567,12 +6950,12 @@
       "ink": []
     },
     {
-      "index": 12,
-      "name": "t1999",
-      "from": 7467,
-      "durationInFrames": 384,
+      "index": 30,
+      "name": "t1999_comfort",
+      "from": 7576,
+      "durationInFrames": 275,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/lounge/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
         "scroll": 0.0
@@ -2582,17 +6965,11 @@
           "id": "strip",
           "piece": "timeline",
           "src": "sets/timeline/piece.svg",
-          "x": 1410,
+          "x": 1110,
           "y": 300,
           "width": 4800.0,
           "height": 250.0,
-          "layer": "back",
-          "move": {
-            "from": 7467,
-            "durationInFrames": 18,
-            "x0": 1410.0,
-            "x1": 1110.0
-          }
+          "layer": "back"
         }
       ],
       "zooms": [
@@ -2795,10 +7172,10 @@
       "ink": []
     },
     {
-      "index": 13,
+      "index": 31,
       "name": "list_intro",
       "from": 7851,
-      "durationInFrames": 404,
+      "durationInFrames": 313,
       "backdrop": {
         "src": "backdrops/study/backdrop.svg",
         "width": 720.0,
@@ -3013,12 +7390,240 @@
       "ink": []
     },
     {
-      "index": 14,
+      "index": 32,
+      "name": "list_cylons",
+      "from": 8164,
+      "durationInFrames": 91,
+      "backdrop": {
+        "src": "backdrops/spaceship/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 810,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 1.2,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "walk",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 33,
       "name": "list_orac",
       "from": 8255,
       "durationInFrames": 60,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/control_room/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
         "scroll": 0.0
@@ -3231,12 +7836,12 @@
       "ink": []
     },
     {
-      "index": 15,
+      "index": 34,
       "name": "list_droids",
       "from": 8315,
-      "durationInFrames": 475,
+      "durationInFrames": 245,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/desert/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
         "scroll": 0.0
@@ -3257,6 +7862,222 @@
             "x0": 510.0,
             "x1": 210.0
           }
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.8,
+        "follow": 0.3,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 360,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 35,
+      "name": "list_droids_saviour",
+      "from": 8560,
+      "durationInFrames": 230,
+      "backdrop": {
+        "src": "backdrops/study/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": 210,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
         }
       ],
       "depthStep": {
@@ -3457,15 +8278,27 @@
       "ink": []
     },
     {
-      "index": 16,
+      "index": 36,
       "name": "list_marvin",
       "from": 8790,
       "durationInFrames": 134,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/corridor/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
-        "scroll": 0.0
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
       },
       "set": [
         {
@@ -3490,8 +8323,8 @@
         "scale": 0.06
       },
       "handheld": {
-        "sway": 0.25,
-        "follow": 0.25,
+        "sway": 1.2,
+        "follow": 0.3,
         "tilts": []
       },
       "cast": [
@@ -3660,11 +8493,15 @@
           "look": "center",
           "actions": [
             {
-              "action": "idle",
+              "action": "walk",
               "params": {}
             },
             {
               "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
               "params": {}
             }
           ],
@@ -3675,15 +8512,27 @@
       "ink": []
     },
     {
-      "index": 17,
+      "index": 37,
       "name": "list_bladerunner",
       "from": 8924,
       "durationInFrames": 318,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/neon_street/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
-        "scroll": 0.0
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
       },
       "set": [
         {
@@ -3708,8 +8557,8 @@
         "scale": 0.06
       },
       "handheld": {
-        "sway": 0.25,
-        "follow": 0.25,
+        "sway": 1.2,
+        "follow": 0.3,
         "tilts": []
       },
       "cast": [
@@ -3878,11 +8727,15 @@
           "look": "center",
           "actions": [
             {
-              "action": "idle",
+              "action": "walk",
               "params": {}
             },
             {
               "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
               "params": {}
             }
           ],
@@ -3893,15 +8746,27 @@
       "ink": []
     },
     {
-      "index": 18,
+      "index": 38,
       "name": "list_neuromancer",
       "from": 9242,
       "durationInFrames": 121,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/server_aisle/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
-        "scroll": 0.0
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
       },
       "set": [
         {
@@ -3926,8 +8791,8 @@
         "scale": 0.06
       },
       "handheld": {
-        "sway": 0.25,
-        "follow": 0.25,
+        "sway": 1.2,
+        "follow": 0.3,
         "tilts": []
       },
       "cast": [
@@ -4096,11 +8961,15 @@
           "look": "center",
           "actions": [
             {
-              "action": "idle",
+              "action": "walk",
               "params": {}
             },
             {
               "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
               "params": {}
             }
           ],
@@ -4111,15 +8980,27 @@
       "ink": []
     },
     {
-      "index": 19,
+      "index": 39,
       "name": "list_data",
       "from": 9363,
       "durationInFrames": 79,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/spaceship/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
-        "scroll": 0.0
+        "scroll": 0.0,
+        "motion": {
+          "type": "recede",
+          "vanish": [
+            360.0,
+            470.0
+          ],
+          "speed": 0.6,
+          "zoom": 2.0972,
+          "period": 2.0,
+          "sync": true,
+          "sprites": []
+        }
       },
       "set": [
         {
@@ -4144,8 +9025,8 @@
         "scale": 0.06
       },
       "handheld": {
-        "sway": 0.25,
-        "follow": 0.25,
+        "sway": 1.2,
+        "follow": 0.3,
         "tilts": []
       },
       "cast": [
@@ -4314,11 +9195,15 @@
           "look": "center",
           "actions": [
             {
-              "action": "idle",
+              "action": "walk",
               "params": {}
             },
             {
               "action": "blink",
+              "params": {}
+            },
+            {
+              "action": "selfie",
               "params": {}
             }
           ],
@@ -4329,12 +9214,12 @@
       "ink": []
     },
     {
-      "index": 20,
+      "index": 40,
       "name": "list_red_dwarf",
       "from": 9442,
       "durationInFrames": 72,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/orbital/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
         "scroll": 0.0
@@ -4555,7 +9440,7 @@
       "ink": []
     },
     {
-      "index": 21,
+      "index": 41,
       "name": "list_skyward",
       "from": 9514,
       "durationInFrames": 397,
@@ -4773,12 +9658,12 @@
       "ink": []
     },
     {
-      "index": 22,
+      "index": 42,
       "name": "list_skippy",
       "from": 9911,
-      "durationInFrames": 498,
+      "durationInFrames": 391,
       "backdrop": {
-        "src": "backdrops/study/backdrop.svg",
+        "src": "backdrops/kitchen/backdrop.svg",
         "width": 720.0,
         "height": 1280.0,
         "scroll": 0.0
@@ -4799,6 +9684,218 @@
             "x0": -1590.0,
             "x1": -1890.0
           }
+        }
+      ],
+      "depthStep": {
+        "y": 24.0,
+        "scale": 0.06
+      },
+      "handheld": {
+        "sway": 0.25,
+        "follow": 0.25,
+        "tilts": []
+      },
+      "cast": [
+        {
+          "id": "james",
+          "puppet": "characters/james/puppet.svg",
+          "rig": {
+            "version": 2,
+            "style": "geometric",
+            "viewBox": [
+              318,
+              970
+            ],
+            "pivots": {
+              "body": [
+                159,
+                960
+              ],
+              "head": [
+                159,
+                285
+              ],
+              "arm_l": [
+                51,
+                312
+              ],
+              "forearm_l": [
+                45,
+                462
+              ],
+              "hand_l": [
+                42,
+                647
+              ],
+              "arm_r": [
+                267,
+                312
+              ],
+              "forearm_r": [
+                273,
+                462
+              ],
+              "hand_r": [
+                276,
+                647
+              ],
+              "brow_l": [
+                -29,
+                -21
+              ],
+              "brow_r": [
+                29,
+                -21
+              ]
+            },
+            "points": {
+              "mouth": [
+                159,
+                202
+              ],
+              "eye_l": [
+                131,
+                145
+              ],
+              "eye_r": [
+                187,
+                145
+              ],
+              "ear_l": [
+                83,
+                155
+              ],
+              "ear_r": [
+                235,
+                155
+              ],
+              "chest": [
+                159,
+                380
+              ],
+              "carry_l": [
+                104,
+                450
+              ],
+              "carry_r": [
+                214,
+                450
+              ],
+              "keys_l": [
+                119,
+                420
+              ],
+              "keys_r": [
+                199,
+                420
+              ],
+              "hip_l": [
+                67,
+                508
+              ],
+              "hip_r": [
+                251,
+                508
+              ],
+              "cross_l": [
+                204,
+                430
+              ],
+              "cross_r": [
+                114,
+                430
+              ],
+              "watch": [
+                184,
+                410
+              ]
+            },
+            "pupilRange": [
+              4,
+              2
+            ],
+            "headScale": 0.47,
+            "headBox": [
+              59,
+              0,
+              200,
+              260
+            ],
+            "body": {
+              "head": 1.0,
+              "neck": 0,
+              "torso_w": 1.0,
+              "torso_h": 1.0,
+              "arm": 1.0,
+              "forearm": 1.0,
+              "arm_w": 1.0,
+              "hands": 1.0,
+              "leg": 370,
+              "leg_w": 1.0,
+              "feet": 1.0
+            },
+            "parts": {
+              "eyes": "eyes",
+              "eyesClosed": "eyes_closed",
+              "brows": "brows",
+              "mouth": "mouth"
+            },
+            "mouthShapes": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "X"
+            ]
+          },
+          "x": 330,
+          "y": 1840,
+          "scale": 1.6,
+          "flip": false,
+          "depth": 0.0,
+          "present": true,
+          "look": "center",
+          "actions": [
+            {
+              "action": "idle",
+              "params": {}
+            },
+            {
+              "action": "blink",
+              "params": {}
+            }
+          ],
+          "hold": {}
+        }
+      ],
+      "beats": [],
+      "ink": []
+    },
+    {
+      "index": 43,
+      "name": "list_recommend",
+      "from": 10302,
+      "durationInFrames": 107,
+      "backdrop": {
+        "src": "backdrops/study/backdrop.svg",
+        "width": 720.0,
+        "height": 1280.0,
+        "scroll": 0.0
+      },
+      "set": [
+        {
+          "id": "strip",
+          "piece": "timeline",
+          "src": "sets/timeline/piece.svg",
+          "x": -1890,
+          "y": 300,
+          "width": 4800.0,
+          "height": 250.0,
+          "layer": "back"
         }
       ],
       "depthStep": {
@@ -4991,7 +10088,7 @@
       "ink": []
     },
     {
-      "index": 23,
+      "index": 44,
       "name": "study_tease",
       "from": 10409,
       "durationInFrames": 249,
@@ -5235,7 +10332,7 @@
       "ink": []
     },
     {
-      "index": 24,
+      "index": 45,
       "name": "blackout",
       "from": 10658,
       "durationInFrames": 21,
@@ -5699,7 +10796,7 @@
     },
     {
       "index": 2,
-      "scene": 0,
+      "scene": 1,
       "character": "james",
       "text": "Most of us don't just worry about some Terminator robot kicking down the door.",
       "action": {
@@ -5909,7 +11006,7 @@
     },
     {
       "index": 3,
-      "scene": 0,
+      "scene": 1,
       "character": "james",
       "text": "We worry about something much closer to home.",
       "action": {
@@ -6034,7 +11131,7 @@
     },
     {
       "index": 4,
-      "scene": 0,
+      "scene": 2,
       "character": "james",
       "text": "That soul-crushing, Kafkaesque feeling of standing in a queue, clutching a single piece of paper.",
       "action": {
@@ -6214,7 +11311,7 @@
     },
     {
       "index": 5,
-      "scene": 0,
+      "scene": 2,
       "character": "james",
       "text": "You just need one signature. To fix a heating duct, or prove you exist.",
       "action": {
@@ -6324,7 +11421,7 @@
     },
     {
       "index": 6,
-      "scene": 0,
+      "scene": 3,
       "character": "james",
       "text": "And the faceless clerk behind the glass doesn't even hate you.",
       "action": {
@@ -6444,7 +11541,7 @@
     },
     {
       "index": 7,
-      "scene": 0,
+      "scene": 3,
       "character": "james",
       "text": "They just tell you it's in the wrong colour ink...",
       "action": {
@@ -6524,7 +11621,7 @@
     },
     {
       "index": 8,
-      "scene": 0,
+      "scene": 3,
       "character": "james",
       "text": "and send you to the back of another line.",
       "action": {
@@ -6604,7 +11701,7 @@
     },
     {
       "index": 9,
-      "scene": 0,
+      "scene": 4,
       "character": "james",
       "text": "That's why Terry Gilliam's Brazil is still one of my favourite sci-fi films of all time.",
       "action": {
@@ -6794,7 +11891,7 @@
     },
     {
       "index": 10,
-      "scene": 0,
+      "scene": 4,
       "character": "james",
       "text": "It nailed that terror of being crushed by a giant, unfeeling system, where no human is actually accountable.",
       "action": {
@@ -7029,7 +12126,7 @@
     },
     {
       "index": 11,
-      "scene": 0,
+      "scene": 5,
       "character": "james",
       "text": "And today, the filing cabinets are just cloud servers.",
       "action": {
@@ -7139,7 +12236,7 @@
     },
     {
       "index": 12,
-      "scene": 0,
+      "scene": 6,
       "character": "james",
       "text": "The pneumatic tubes are algorithms.",
       "action": {
@@ -7242,7 +12339,7 @@
     },
     {
       "index": 13,
-      "scene": 0,
+      "scene": 6,
       "character": "james",
       "text": "And the clerk behind the glass is a water company website chatbot.",
       "action": {
@@ -7392,7 +12489,7 @@
     },
     {
       "index": 14,
-      "scene": 1,
+      "scene": 7,
       "character": "james",
       "text": "And yet... I'm not afraid.",
       "action": {
@@ -7482,7 +12579,7 @@
     },
     {
       "index": 15,
-      "scene": 1,
+      "scene": 7,
       "character": "james",
       "text": "In fact, I'm genuinely optimistic about where we're going.",
       "action": {
@@ -7627,7 +12724,7 @@
     },
     {
       "index": 16,
-      "scene": 1,
+      "scene": 7,
       "character": "james",
       "text": "And I'll tell you why. Because I'm a massive fan of science fiction.",
       "action": {
@@ -7767,7 +12864,7 @@
     },
     {
       "index": 17,
-      "scene": 2,
+      "scene": 8,
       "character": "james",
       "text": "We tend to think of sci-fi as escapism. Fun stories about spaceships and lasers.",
       "action": {
@@ -7987,7 +13084,7 @@
     },
     {
       "index": 18,
-      "scene": 2,
+      "scene": 8,
       "character": "james",
       "text": "I think of it differently.",
       "action": {
@@ -8032,7 +13129,7 @@
     },
     {
       "index": 19,
-      "scene": 2,
+      "scene": 8,
       "character": "james",
       "text": "I think real-world technology actually follows the imagination of sci-fi authors. Not the other way around.",
       "action": {
@@ -8272,7 +13369,7 @@
     },
     {
       "index": 20,
-      "scene": 3,
+      "scene": 9,
       "character": "james",
       "text": "Star Trek communicators became flip phones.",
       "action": {
@@ -8402,7 +13499,7 @@
     },
     {
       "index": 21,
-      "scene": 3,
+      "scene": 10,
       "character": "james",
       "text": "Video conferencing became everyday life.",
       "action": {
@@ -8527,7 +13624,7 @@
     },
     {
       "index": 22,
-      "scene": 3,
+      "scene": 11,
       "character": "james",
       "text": "The universal translator? We literally carry one of those in our pockets now.",
       "action": {
@@ -8697,7 +13794,7 @@
     },
     {
       "index": 23,
-      "scene": 4,
+      "scene": 12,
       "character": "james",
       "text": "Of course, not all sci-fi tropes have come to fruition yet.",
       "action": {
@@ -8817,7 +13914,7 @@
     },
     {
       "index": 24,
-      "scene": 4,
+      "scene": 12,
       "character": "james",
       "text": "As Leo McGarry famously says, \"Where's my jetpack?\"",
       "action": {
@@ -8962,7 +14059,7 @@
     },
     {
       "index": 25,
-      "scene": 4,
+      "scene": 13,
       "character": "james",
       "text": "Still, for over a hundred and fifty years, science fiction has been humanity's giant, crowd-sourced thought experiment.",
       "action": {
@@ -9207,7 +14304,7 @@
     },
     {
       "index": 26,
-      "scene": 4,
+      "scene": 14,
       "character": "james",
       "text": "We have mapped out almost every single worst-case scenario, blind spot, and philosophical trap.",
       "action": {
@@ -9457,7 +14554,7 @@
     },
     {
       "index": 27,
-      "scene": 4,
+      "scene": 14,
       "character": "james",
       "text": "Long before a single line of modern neural network code was ever written.",
       "action": {
@@ -9617,7 +14714,7 @@
     },
     {
       "index": 28,
-      "scene": 6,
+      "scene": 16,
       "character": "james",
       "text": "Just look at how long we've been stress-testing this.",
       "action": {
@@ -9710,7 +14807,7 @@
     },
     {
       "index": 29,
-      "scene": 6,
+      "scene": 16,
       "character": "james",
       "text": "People think AI anxiety started with Chat G P T. Nope.",
       "action": {
@@ -9840,7 +14937,7 @@
     },
     {
       "index": 30,
-      "scene": 7,
+      "scene": 17,
       "character": "james",
       "text": "Eighteen seventy-two. Erewhon, by Samuel Butler.",
       "action": {
@@ -9955,7 +15052,7 @@
     },
     {
       "index": 31,
-      "scene": 7,
+      "scene": 17,
       "character": "james",
       "text": "Over a hundred and fifty years ago, in a chapter called The Book of the Machines,",
       "action": {
@@ -10095,7 +15192,7 @@
     },
     {
       "index": 32,
-      "scene": 7,
+      "scene": 18,
       "character": "james",
       "text": "Butler proposed that machines were evolving faster than humans,",
       "action": {
@@ -10260,7 +15357,7 @@
     },
     {
       "index": 33,
-      "scene": 7,
+      "scene": 18,
       "character": "james",
       "text": "and might eventually develop consciousness, and overtake us.",
       "action": {
@@ -10420,7 +15517,7 @@
     },
     {
       "index": 34,
-      "scene": 8,
+      "scene": 19,
       "character": "james",
       "text": "Nineteen oh nine. The Machine Stops, by E. M. Forster.",
       "action": {
@@ -10580,7 +15677,7 @@
     },
     {
       "index": 35,
-      "scene": 8,
+      "scene": 20,
       "character": "james",
       "text": "Long before smartphones or Zoom calls, Forster imagined humanity living underground, in isolated ten-by-ten cubicles.",
       "action": {
@@ -10880,7 +15977,7 @@
     },
     {
       "index": 36,
-      "scene": 8,
+      "scene": 21,
       "character": "james",
       "text": "Only ever working remotely. Hardly ever seeing each other. And getting everything we need delivered to us.",
       "action": {
@@ -11070,7 +16167,7 @@
     },
     {
       "index": 37,
-      "scene": 8,
+      "scene": 21,
       "character": "james",
       "text": "Sound familiar at all?",
       "action": {
@@ -11140,7 +16237,7 @@
     },
     {
       "index": 38,
-      "scene": 9,
+      "scene": 22,
       "character": "james",
       "text": "Nineteen sixty-five. Dune, by Frank Herbert.",
       "action": {
@@ -11260,7 +16357,7 @@
     },
     {
       "index": 39,
-      "scene": 9,
+      "scene": 23,
       "character": "james",
       "text": "Here's a brilliant piece of sci-fi irony, and likely a deliberate nod to Samuel Butler.",
       "action": {
@@ -11455,7 +16552,7 @@
     },
     {
       "index": 40,
-      "scene": 9,
+      "scene": 23,
       "character": "james",
       "text": "Herbert gave us the Butlerian Jihad, where humanity rises up and smashes all the thinking machines,",
       "action": {
@@ -11650,7 +16747,7 @@
     },
     {
       "index": 41,
-      "scene": 9,
+      "scene": 23,
       "character": "james",
       "text": "because we became too dependent on them.",
       "action": {
@@ -11745,7 +16842,7 @@
     },
     {
       "index": 42,
-      "scene": 9,
+      "scene": 24,
       "character": "james",
       "text": "And without spoiling anything, let's just say the extended universe has some very interesting places it goes with that whole idea.",
       "action": {
@@ -11970,7 +17067,7 @@
     },
     {
       "index": 43,
-      "scene": 10,
+      "scene": 25,
       "character": "james",
       "text": "Nineteen sixty-eight. Two thousand and one, A Space Odyssey.",
       "action": {
@@ -12105,7 +17202,7 @@
     },
     {
       "index": 44,
-      "scene": 10,
+      "scene": 25,
       "character": "james",
       "text": "HAL nine thousand wasn't evil.",
       "action": {
@@ -12195,7 +17292,7 @@
     },
     {
       "index": 45,
-      "scene": 10,
+      "scene": 25,
       "character": "james",
       "text": "He was just trapped by conflicting human instructions. Relay the truth accurately, and keep the mission secret.",
       "action": {
@@ -12370,7 +17467,7 @@
     },
     {
       "index": 46,
-      "scene": 10,
+      "scene": 26,
       "character": "james",
       "text": "That is literally the exact alignment problem engineers are trying to solve today.",
       "action": {
@@ -12550,7 +17647,7 @@
     },
     {
       "index": 47,
-      "scene": 11,
+      "scene": 27,
       "character": "james",
       "text": "Nineteen eighty-four. The Terminator.",
       "action": {
@@ -12640,7 +17737,7 @@
     },
     {
       "index": 48,
-      "scene": 11,
+      "scene": 27,
       "character": "james",
       "text": "Skynet wasn't born out of malice either. It was built to protect us.",
       "action": {
@@ -12810,7 +17907,7 @@
     },
     {
       "index": 49,
-      "scene": 11,
+      "scene": 28,
       "character": "james",
       "text": "It decided its creators trying to pull the plug was a threat to its mandate,",
       "action": {
@@ -12965,7 +18062,7 @@
     },
     {
       "index": 50,
-      "scene": 11,
+      "scene": 28,
       "character": "james",
       "text": "and acted in cold self-defence.",
       "action": {
@@ -13060,7 +18157,7 @@
     },
     {
       "index": 51,
-      "scene": 12,
+      "scene": 29,
       "character": "james",
       "text": "Nineteen ninety-nine. The Matrix.",
       "action": {
@@ -13140,7 +18237,7 @@
     },
     {
       "index": 52,
-      "scene": 12,
+      "scene": 30,
       "character": "james",
       "text": "Comfort, as a cage.",
       "action": {
@@ -13215,7 +18312,7 @@
     },
     {
       "index": 53,
-      "scene": 12,
+      "scene": 30,
       "character": "james",
       "text": "The fear that we'll hand over so much decision-making that we quietly surrender our agency.",
       "action": {
@@ -13420,7 +18517,7 @@
     },
     {
       "index": 54,
-      "scene": 13,
+      "scene": 31,
       "character": "james",
       "text": "That's just the tip of the iceberg.",
       "action": {
@@ -13465,7 +18562,7 @@
     },
     {
       "index": 55,
-      "scene": 13,
+      "scene": 31,
       "character": "james",
       "text": "If you haven't explored much of this stuff, here are some of my absolute favourite takes on AI. Roughly in the order they came along.",
       "action": {
@@ -13735,7 +18832,7 @@
     },
     {
       "index": 56,
-      "scene": 13,
+      "scene": 32,
       "character": "james",
       "text": "The Cylons, from Battlestar Galactica.",
       "action": {
@@ -13860,7 +18957,7 @@
     },
     {
       "index": 57,
-      "scene": 14,
+      "scene": 33,
       "character": "james",
       "text": "Orac, from Blake's Seven.",
       "action": {
@@ -13955,7 +19052,7 @@
     },
     {
       "index": 58,
-      "scene": 15,
+      "scene": 34,
       "character": "james",
       "text": "The Star Wars droids.",
       "action": {
@@ -14020,7 +19117,7 @@
     },
     {
       "index": 59,
-      "scene": 15,
+      "scene": 34,
       "character": "james",
       "text": "And let's be honest, R two D two is possibly the best character in the entire trilogy.",
       "action": {
@@ -14195,7 +19292,7 @@
     },
     {
       "index": 60,
-      "scene": 15,
+      "scene": 35,
       "character": "james",
       "text": "The most emotive character, with the least faculties to actually express it.",
       "action": {
@@ -14350,7 +19447,7 @@
     },
     {
       "index": 61,
-      "scene": 15,
+      "scene": 35,
       "character": "james",
       "text": "And pretty much the saviour of every single plot line.",
       "action": {
@@ -14475,7 +19572,7 @@
     },
     {
       "index": 62,
-      "scene": 16,
+      "scene": 36,
       "character": "james",
       "text": "Marvin the Paranoid Android, from The Hitchhiker's Guide to the Galaxy.",
       "action": {
@@ -14620,7 +19717,7 @@
     },
     {
       "index": 63,
-      "scene": 17,
+      "scene": 37,
       "character": "james",
       "text": "Blade Runner. And by extension Alien, since those universes are practically linked at the hip,",
       "action": {
@@ -14780,7 +19877,7 @@
     },
     {
       "index": 64,
-      "scene": 17,
+      "scene": 37,
       "character": "james",
       "text": "when it comes to corporate synths, and questioning what makes a mind human.",
       "action": {
@@ -14925,7 +20022,7 @@
     },
     {
       "index": 65,
-      "scene": 18,
+      "scene": 38,
       "character": "james",
       "text": "William Gibson's Neuromancer. An absolute cyberpunk classic.",
       "action": {
@@ -15085,7 +20182,7 @@
     },
     {
       "index": 66,
-      "scene": 19,
+      "scene": 39,
       "character": "james",
       "text": "Data, from Star Trek, The Next Generation.",
       "action": {
@@ -15180,7 +20277,7 @@
     },
     {
       "index": 67,
-      "scene": 20,
+      "scene": 40,
       "character": "james",
       "text": "Holly, and Kryten, from Red Dwarf.",
       "action": {
@@ -15265,7 +20362,7 @@
     },
     {
       "index": 68,
-      "scene": 21,
+      "scene": 41,
       "character": "james",
       "text": "The AIs in Brandon Sanderson's Skyward series.",
       "action": {
@@ -15380,7 +20477,7 @@
     },
     {
       "index": 69,
-      "scene": 21,
+      "scene": 41,
       "character": "james",
       "text": "Again, no spoilers. Just an incredible story about where artificial minds can go.",
       "action": {
@@ -15600,7 +20697,7 @@
     },
     {
       "index": 70,
-      "scene": 21,
+      "scene": 41,
       "character": "james",
       "text": "And finally, saving the best for last...",
       "action": {
@@ -15710,7 +20807,7 @@
     },
     {
       "index": 71,
-      "scene": 22,
+      "scene": 42,
       "character": "james",
       "text": "Skippy the Magnificent, from Craig Alanson's ongoing Expeditionary Force series.",
       "action": {
@@ -15880,7 +20977,7 @@
     },
     {
       "index": 72,
-      "scene": 22,
+      "scene": 42,
       "character": "james",
       "text": "A brilliant, snarky beer-can of an AI. And trust me, it is hilarious.",
       "action": {
@@ -16030,7 +21127,7 @@
     },
     {
       "index": 73,
-      "scene": 22,
+      "scene": 43,
       "character": "james",
       "text": "I definitely recommend checking those out if you haven't already.",
       "action": {
@@ -16145,7 +21242,7 @@
     },
     {
       "index": 74,
-      "scene": 23,
+      "scene": 44,
       "character": "james",
       "text": "But my single favourite exploration of AI? That one gets a video of its own.",
       "action": {
@@ -16384,7 +21481,7 @@
   },
   "cards": [
     {
-      "scene": 5,
+      "scene": 15,
       "name": "chapter_stress_test",
       "text": "150 Years of Stress-Testing the Future",
       "durationInFrames": 75,
