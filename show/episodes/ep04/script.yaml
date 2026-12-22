@@ -12,6 +12,12 @@
 episode: ep04
 title: Why I'm Not Afraid of AI (Part 1)
 display_title: Why I'm Not Afraid of AI (Part 1)
+youtube:
+  description: |
+    James is stuck in a queue at a faceless ministry, and everyone around him is terrified of AI. He isn't, because he's a massive science fiction fan, and sci-fi has been stress-testing this future for a hundred and fifty years. From Erewhon and E. M. Forster to HAL, the Terminator, Orac, Marvin and Skippy, plus his reading list.
+
+    Part 2 is the next episode.
+  tags: [AI, science fiction, sci-fi]
 fps: 30
 audio_pad: 0.05
 pause_after: 0.2
