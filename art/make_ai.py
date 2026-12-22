@@ -133,14 +133,16 @@ def ministry():
     write("backdrops", "ministry", {"backdrop.svg": svg(W, H, ministry_body(), "The ministry: grey government office, filing cabinets left, pneumatic tubes, strip lights, the clerk's frosted window right. Made by art/make_ai.py.")})
     night = ministry_body(night=True)
     write("backdrops", "ministry_night", {"backdrop.svg": svg(W, H, night, "The ministry after hours: one strip light on. Made by art/make_ai.py.")})
-    # the doors: the night office cut down the middle, each half its own piece (anchor bottom centre)
-    for side, x0 in (("l", 0), ("r", 360)):
-        body = [f'<g transform="translate({-x0} 0)">'] + night + ["</g>"]
-        edge = 352 if side == "l" else 0
-        body.append(rect(edge, 0, 8, H, "#2c322e"))
-        write("sets", f"ministry_door_{side}", {
-            "piece.svg": svg(360, H, body, f"The ministry's back wall after hours, {'left' if side == 'l' else 'right'} half, for the doors opening onto the meadow. Anchor: bottom centre. Made by art/make_ai.py."),
-            "piece.json": json.dumps({"layer": "back"}) + "\n"})
+    # the doors: the office cut down the middle, each half its own piece (anchor bottom centre);
+    # ministry_door_l/_r after hours (ep05's doors), ministry_door_day_l/_r in daylight (the callback)
+    for prefix, body0, when in (("ministry_door", night, "after hours"), ("ministry_door_day", ministry_body(), "in daylight")):
+        for side, x0 in (("l", 0), ("r", 360)):
+            body = [f'<g transform="translate({-x0} 0)">'] + body0 + ["</g>"]
+            edge = 352 if side == "l" else 0
+            body.append(rect(edge, 0, 8, H, "#2c322e"))
+            write("sets", f"{prefix}_{side}", {
+                "piece.svg": svg(360, H, body, f"The ministry's back wall {when}, {'left' if side == 'l' else 'right'} half, for the doors opening onto the meadow. Anchor: bottom centre. Made by art/make_ai.py."),
+                "piece.json": json.dumps({"layer": "back"}) + "\n"})
     # the counter across the bottom
     c = [rect(0, 40, W, 200, "#6f6a5c"), rect(0, 40, W, 18, "#8a8474"), rect(0, 58, W, 8, "#55513f"),
          poly([(0, 66), (W, 66), (W, 240), (0, 240)], "#5f5a4c")]
@@ -456,13 +458,235 @@ def meadow():
     write("backdrops", "meadow", {"backdrop.svg": svg(W, H, b, "Rolling green hills, wildflowers, the sun top right in a big blue sky. Made by art/make_ai.py.")})
 
 
+# ------------------------------------------------------------------ cutaway locations (the ep04/ep05 restage)
+# Depth backdrops for walking at camera (scene `motion: recede`), drawn self-similar like
+# art/make_rooms.py's corridor so they zoom-loop: bays repeat every REPEAT at a constant depth ratio.
+VX, VY, S = 360, 470, 0.8
+RATIO, REPEAT = 1.28, 3
+ZOOM = RATIO ** REPEAT
+
+
+def P(X, Y, z):
+    return VX + S * X / z, VY + S * Y / z
+
+
+def depth_json(zoom=ZOOM):
+    return json.dumps({"vanish": [VX, VY], "zoom": round(zoom, 4), "sync": True, "sprites": []}, indent=2) + "\n"
+
+
+def hall(bg, wall, ceil, floor, wall_cols, ceil_col, floor_col, bay, half=520, top=-380, bottom=420):
+    """A long room running away from the camera; bay(b, za, zb, zm, k) decorates each bay."""
+    zs = [0.25 * RATIO ** k for k in range(30)]
+    zn, zf = 0.2, 300
+    b = [rect(-10, -10, W + 20, H + 20, bg)]
+    b.append(poly([P(-half, top, zn), P(half, top, zn), P(half, top, zf), P(-half, top, zf)], ceil_col))
+    b.append(poly([P(-half, bottom, zn), P(half, bottom, zn), P(half, bottom, zf), P(-half, bottom, zf)], floor_col))
+    for side, col in ((-1, wall_cols[0]), (1, wall_cols[1])):
+        X = half * side
+        b.append(poly([P(X, top, zn), P(X, top, zf), P(X, bottom, zf), P(X, bottom, zn)], col))
+    for i in range(len(zs) - 1):
+        za, zb = zs[i], zs[i + 1]
+        bay(b, za, zb, lambda f, za=za, zb=zb: za + (zb - za) * f, i % REPEAT, half, top, bottom)
+    return b
+
+
+def server_aisle():
+    rnd = seeded(51)
+
+    def bay(b, za, zb, zm, k, half, top, bottom):
+        b.append(poly([P(-60, top, zm(0.2)), P(60, top, zm(0.2)), P(60, top, zm(0.7)), P(-60, top, zm(0.7))], "#cfe9ff"))
+        for side in (-1, 1):
+            X = half * side
+            for f0, f1 in ((0.04, 0.48), (0.52, 0.96)):     # two racks a bay, each with a door of LEDs
+                b.append(poly([P(X, top + 40, zm(f0)), P(X, top + 40, zm(f1)), P(X, bottom, zm(f1)), P(X, bottom, zm(f0))], "#1c2430"))
+                for r in range(9):
+                    y = top + 70 + r * 70
+                    b.append(poly([P(X, y, zm(f0 + 0.03)), P(X, y, zm(f1 - 0.03)), P(X, y + 40, zm(f1 - 0.03)), P(X, y + 40, zm(f0 + 0.03))], "#2a3442"))
+                    for d in range(3):
+                        f = f0 + 0.08 + d * (f1 - f0 - 0.16) / 2
+                        c = ["#5fe08a", "#3c8de8", "#5fe08a", "#f2c230"][(r + d + k) % 4]
+                        b.append(poly([P(X, y + 14, zm(f)), P(X, y + 14, zm(f + 0.02)), P(X, y + 24, zm(f + 0.02)), P(X, y + 24, zm(f))], c))
+        b.append(poly([P(-half, bottom, za), P(half, bottom, za), P(half, bottom, zm(0.04)), P(-half, bottom, zm(0.04))], "#4b5563"))
+    b = hall("#0f141c", None, None, None, ("#151b24", "#131820"), "#202834", "#323b48", bay)
+    write("backdrops", "server_aisle", {"backdrop.svg": svg(W, H, b, "A server-room aisle running away from the camera, racks of blinking lights both sides; zoom-loops (backdrop.json). Made by art/make_ai.py."),
+                                        "backdrop.json": depth_json()})
+
+
+def spaceship():
+    def bay(b, za, zb, zm, k, half, top, bottom):
+        # ribs of the hull, a blue light strip along each wall, a round port on alternate sides
+        b.append(poly([P(-half, top, za), P(half, top, za), P(half, top, zm(0.08)), P(-half, top, zm(0.08))], "#c9d1dc"))
+        for side in (-1, 1):
+            X = half * side
+            b.append(poly([P(X, top, za), P(X, top, zm(0.08)), P(X, bottom, zm(0.08)), P(X, bottom, za)], "#c9d1dc"))
+            b.append(poly([P(X, 60, za), P(X, 60, zb), P(X, 80, zb), P(X, 80, za)], "#7fd3ff"))
+            if (k + (side > 0)) % 2 == 0:
+                cx, cz = -180, zm(0.5)
+                pts = [P(X, cx + 110 * math.sin(a), za + (zb - za) * (0.5 + 0.22 * math.cos(a))) for a in [j * math.pi / 6 for j in range(12)]]
+                b.append(poly(pts, "#8a96a6"))
+                pts = [P(X, cx + 86 * math.sin(a), za + (zb - za) * (0.5 + 0.17 * math.cos(a))) for a in [j * math.pi / 6 for j in range(12)]]
+                b.append(poly(pts, "#0b1024"))
+                sx, sy = P(X, cx - 30, zm(0.47))
+                b.append(f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="{max(1.0, 6 / zm(0.5)):.1f}" fill="#ffffff"/>')
+            else:
+                b.append(poly([P(X, -260, zm(0.3)), P(X, -260, zm(0.7)), P(X, -40, zm(0.7)), P(X, -40, zm(0.3))], "#dfe5ec"))
+                b.append(poly([P(X, -230, zm(0.36)), P(X, -230, zm(0.64)), P(X, -190, zm(0.64)), P(X, -190, zm(0.36))], "#e8473c" if k == 1 else "#5fbf4a"))
+        b.append(poly([P(-80, top, zm(0.3)), P(80, top, zm(0.3)), P(80, top, zm(0.6)), P(-80, top, zm(0.6))], "#ffffff"))
+        b.append(poly([P(-200, bottom, zm(0.2)), P(200, bottom, zm(0.2)), P(200, bottom, zm(0.26)), P(-200, bottom, zm(0.26))], "#9aa5b4"))
+    b = hall("#e9edf2", None, None, None, ("#e3e8ee", "#d9dfe7"), "#eef2f6", "#aeb8c5", bay, half=480, top=-360)
+    write("backdrops", "spaceship", {"backdrop.svg": svg(W, H, b, "A white spaceship corridor running away from the camera: hull ribs, blue light strips, round ports onto stars; zoom-loops. Made by art/make_ai.py."),
+                                     "backdrop.json": depth_json()})
+
+
+def neon_street():
+    rnd = seeded(53)
+    NEON = ["#ff3fa4", "#3ff2ff", "#f2c230", "#9b59d0", "#5fe08a", "#ff6a4a"]
+
+    def bay(b, za, zb, zm, k, half, top, bottom):
+        for side in (-1, 1):
+            X = half * side
+            c = ["#1d1730", "#231a36", "#18142a"][k]
+            b.append(poly([P(X, -900, za), P(X, -900, zb), P(X, bottom, zb), P(X, bottom, za)], c))
+            for r in range(5):   # lit windows
+                y = -820 + r * 130
+                b.append(poly([P(X, y, zm(0.2)), P(X, y, zm(0.4)), P(X, y + 60, zm(0.4)), P(X, y + 60, zm(0.2))], "#3a2f55" if (r + k) % 3 else "#f2c27a"))
+                b.append(poly([P(X, y, zm(0.6)), P(X, y, zm(0.8)), P(X, y + 60, zm(0.8)), P(X, y + 60, zm(0.6))], "#3a2f55" if (r + k + 1) % 3 else "#f2c27a"))
+            n = NEON[(k * 2 + (side > 0)) % len(NEON)]
+            b.append(poly([P(X * 0.92, -200, zm(0.3)), P(X * 0.92, -200, zm(0.7)), P(X * 0.92, -60, zm(0.7)), P(X * 0.92, -60, zm(0.3))], n, ' opacity="0.9"'))
+            b.append(poly([P(X * 0.92, -180, zm(0.36)), P(X * 0.92, -180, zm(0.64)), P(X * 0.92, -80, zm(0.64)), P(X * 0.92, -80, zm(0.36))], "#120d1e"))
+            b.append(poly([P(X, 180, za), P(X, 180, zb), P(X, bottom, zb), P(X, bottom, za)], n, ' opacity="0.25"'))
+        # puddle reflections down the middle
+        b.append(poly([P(-120, bottom, zm(0.3)), P(60, bottom, zm(0.3)), P(80, bottom, zm(0.5)), P(-100, bottom, zm(0.5))], NEON[k % len(NEON)], ' opacity="0.25"'))
+    b = hall("#0a0814", None, None, None, ("#18142a", "#18142a"), "#0a0814", "#1b1a26", bay, half=500, top=-900)
+    for x in range(0, W, 23):   # rain
+        y = rnd.uniform(0, H)
+        b.append(line(x, y, x - 8, y + 40, "#9fb6ff", 1.5, ' opacity="0.35"'))
+    write("backdrops", "neon_street", {"backdrop.svg": svg(W, H, b, "A rainy neon street at night running away from the camera; zoom-loops. Made by art/make_ai.py."),
+                                       "backdrop.json": depth_json()})
+
+
+def meadow_path():
+    rnd = seeded(54)
+    b = [rect(-10, -10, W + 20, H + 20, "#cfe9f7")]
+    b += faceted(0, 0, W, 470, 6, 4, rnd, lambda cx, cy: shade(mix("#4f9fe0", "#cfe9f7", cy / 470), rnd.uniform(-0.03, 0.03)))
+    zs = [0.2 * RATIO ** k for k in range(34)]
+    G = 420
+    zn, zf = 0.2, 300
+    b.append(poly([P(-3000, G, zn), P(3000, G, zn), P(3000, G, zf), P(-3000, G, zf)], "#5a9c4e"))
+    for i in range(len(zs) - 1):
+        za, zb = zs[i], zs[i + 1]
+        k = i % REPEAT
+        for side in (-1, 1):   # alternating strips of field either side
+            b.append(poly([P(160 * side, G, za), P(160 * side, G, zb), P(2400 * side, G, zb), P(2400 * side, G, za)], ["#5a9c4e", "#6fae64", "#4c8c41"][k]))
+            hx = 700 * side   # a hedge, and a flower clump
+            b.append(poly([P(hx, G, za), P(hx, G, zm := za + (zb - za) * 0.6), P(hx, G - 140, zm), P(hx, G - 160, za + (zb - za) * 0.3), P(hx, G - 140, za)], "#3f7a3a"))
+            fx = 300 * side
+            for c, df in (("#f2c230", 0.2), ("#ffffff", 0.5), ("#e8473c", 0.8)):
+                z = za + (zb - za) * df
+                x, y = P(fx + 40 * df * side, G - 10, z)
+                b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{max(0.6, 14 / z):.1f}" fill="{c}"/>')
+    b.append(poly([P(-160, G, zn), P(160, G, zn), P(160, G, zf), P(-160, G, zf)], "#c9b48a"))
+    b.append(poly([P(-160, G, zn), P(-40, G, zn), P(-40, G, zf), P(-160, G, zf)], "#b9a378"))
+    b += gem(560, 150, 60, ["#fff6d0", "#ffeaa0", "#fff1b8"], n=12)
+    write("backdrops", "meadow_path", {"backdrop.svg": svg(W, H, b, "A path through the meadow running away from the camera, hedges and flowers either side; zoom-loops. Made by art/make_ai.py."),
+                                       "backdrop.json": depth_json()})
+
+
+def desert():
+    rnd = seeded(55)
+    b = faceted(0, 0, W, 700, 6, 6, rnd, lambda cx, cy: shade(mix("#e98a4a", "#f7d9a0", cy / 700), rnd.uniform(-0.03, 0.03)))
+    b += gem(560, 210, 64, ["#fff1c1", "#ffe39a"], n=12)
+    b.append('<circle cx="560" cy="210" r="160" fill="#fff1c1" opacity="0.2"/>')
+    for (top, amp, col, sd) in ((640, 60, "#e0a458", 1), (760, 80, "#d4934a", 2), (900, 90, "#c9873f", 3), (1060, 70, "#b8783a", 4)):
+        r2 = seeded(200 + sd)
+        pts = [(-20, H)] + [(-20 + i * (W + 40) / 5, top + amp * math.sin(i * 1.7 + sd) + r2.uniform(-12, 12)) for i in range(6)] + [(W + 20, H)]
+        b.append(poly(pts, col))
+        for i in range(5):
+            a, c = pts[i + 1], pts[i + 2]
+            b.append(poly([a, c, ((a[0] + c[0]) / 2, max(a[1], c[1]) + 50)], shade(col, 0.08)))
+    # half-buried machines: broken cogs and a toppled tower
+    for cx, cy, r in ((90, 760, 70), (640, 880, 54)):
+        b += gem(cx, cy, r, ["#6b6f76", "#5a5e65", "#7c8087"], n=10)
+        b += gem(cx, cy, r * 0.4, ["#c9873f"], n=8)
+    b.append(poly([(500, 700), (700, 640), (708, 668), (510, 726)], "#5a5e65"))
+    b.append(poly([(620, 660), (640, 655), (652, 600), (632, 604)], "#6b6f76"))
+    write("backdrops", "desert", {"backdrop.svg": svg(W, H, b, "Sand dunes under a hot sky, broken machine cogs half buried. Made by art/make_ai.py.")})
+
+
+def waiting_room():
+    rnd = seeded(56)
+    b = faceted(0, 0, W, H, 8, 14, rnd, lambda cx, cy: shade(mix("#c8cdb8", "#9aa08c", cy / H), rnd.uniform(-0.04, 0.04)))
+    b.append(rect(0, 0, W, 90, "#7d8476"))
+    for x0 in (60, 420):
+        b.append(rect(x0, 30, 240, 22, "#f4f8e6"))
+    # the ticket board, top centre-right, and a long queue rope
+    b.append(rect(420, 130, 280, 150, "#1b1b1b"))
+    b.append(text(560, 168, "NOW SERVING", 20, "#e7e2cf"))
+    b.append(text(560, 245, "0004", 64, "#e8473c", family="Courier New, monospace", weight="700"))
+    b.append(rect(20, 130, 300, 110, "#f4efdc"))
+    b.append(text(170, 172, "PLEASE WAIT", 26, "#2b2b2b"))
+    b.append(text(170, 212, "YOUR TURN WILL COME", 16, "#2b2b2b"))
+    # rows of moulded chairs down both sides
+    for y0 in (700, 860, 1020):
+        for x0 in list(range(-20, 220, 78)) + list(range(500, 760, 78)):
+            c = ["#d3542f", "#2f6fb8", "#d3542f"][(x0 // 78) % 3]
+            b.append(poly([(x0, y0), (x0 + 66, y0), (x0 + 62, y0 + 80), (x0 + 4, y0 + 80)], c))
+            b.append(poly([(x0 - 4, y0 + 80), (x0 + 70, y0 + 80), (x0 + 66, y0 + 104), (x0, y0 + 104)], shade(c, -0.2)))
+    for x in (230, 490):   # queue posts and the rope
+        b.append(rect(x - 6, 600, 12, 300, "#b98d3e"))
+        b += gem(x, 600, 14, ["#d9b44a", "#b98d3e"], n=8)
+    b.append('<path d="M230 640 Q360 700 490 640" fill="none" stroke="#a83226" stroke-width="10"/>')
+    write("backdrops", "waiting_room", {"backdrop.svg": svg(W, H, b, "The ministry's waiting room: rows of plastic chairs, a queue rope, NOW SERVING 0004, PLEASE WAIT. Made by art/make_ai.py.")})
+
+
+def orbital():
+    rnd = seeded(57)
+    b = [rect(0, 0, W, H, "#05060f")]
+    for _ in range(160):
+        x, y = rnd.uniform(0, W), rnd.uniform(0, 900)
+        b.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rnd.choice([1, 1, 1.5, 2])}" fill="#ffffff" opacity="{rnd.uniform(0.4, 1):.2f}"/>')
+    # a vast ring habitat curving across the sky, green and blue on its inner face
+    b.append('<ellipse cx="360" cy="520" rx="560" ry="200" fill="none" stroke="#2c3a5a" stroke-width="70"/>')
+    b.append('<path d="M-200 520 A560 200 0 0 0 920 520" fill="none" stroke="#5a9c4e" stroke-width="54"/>')
+    b.append('<path d="M-200 520 A560 200 0 0 0 920 520" fill="none" stroke="#3c8de8" stroke-width="16" stroke-dasharray="60 90"/>')
+    b.append('<path d="M-200 520 A560 200 0 0 1 920 520" fill="none" stroke="#8fa3c6" stroke-width="28" opacity="0.8"/>')
+    b += gem(600, 140, 40, ["#fff4c2", "#ffe39a"], n=10)
+    # the viewing deck: a window frame and the rail
+    for x0 in (0, 680):
+        b.append(rect(x0, 0, 40, H, "#cfd6df"))
+    b.append(rect(0, 0, W, 40, "#cfd6df"))
+    b.append(rect(0, 900, W, H - 900, "#d9dfe7"))
+    b.append(rect(0, 900, W, 18, "#eef2f6"))
+    b.append(rect(0, 960, W, 10, "#9aa5b4"))
+    for x in range(30, W, 120):
+        b.append(rect(x, 960, 8, 140, "#9aa5b4"))
+    write("backdrops", "orbital", {"backdrop.svg": svg(W, H, b, "A viewing deck looking out at a vast ring habitat across the stars. Made by art/make_ai.py.")})
+
+
+def control_variants():
+    """control_room tinted for the two AIs: red for Samaritan, amber for The Machine."""
+    src = (SHOW / "backdrops" / "control_room" / "backdrop.svg").read_text(encoding="utf-8")
+    for name, tint, op in (("control_red", "#c0201a", 0.30), ("control_amber", "#e0a020", 0.22)):
+        out = src.replace("</svg>", f'  <rect x="0" y="0" width="{W}" height="{H}" fill="{tint}" opacity="{op}"/>\n</svg>')
+        out = out.replace("Dark room, a wall of", f"{name}: the control room tinted for {'Samaritan' if 'red' in name else 'The Machine'}. Dark room, a wall of")
+        write("backdrops", name, {"backdrop.svg": out})
+
+
 def main():
     ministry()
     study()
     timeline()
     control_room()
     meadow()
-    print("wrote ministry, ministry_night, study, control_room, meadow and their set pieces")
+    server_aisle()
+    spaceship()
+    neon_street()
+    meadow_path()
+    desert()
+    waiting_room()
+    orbital()
+    control_variants()
+    print("wrote ministry, ministry_night, study, control_room, meadow, the cutaway locations and their set pieces")
 
 
 if __name__ == "__main__":

@@ -52,13 +52,14 @@ drawn and framed this way; the series is still called "the stand-up".
 - **study**: James's study, sci-fi paperbacks either side, model rocket top left, globe lamp right; the top band is kept clear for the `timeline` strip (bottom at y 300).
 - **control_room**: dark room, a wall of dim surveillance screens and a fine grid (ep05), with `red_triangle` (Samaritan, x 112) and `yellow_square` (The Machine, x 608) at y 760.
 - **meadow**: rolling green hills, wildflowers, the sun top right; the bright place outside the ministry (ep05: `ministry_door_l` / `_r` at x 180 and 540 slide apart onto it).
+- **Cutaways** (ep04, ep05 restage, Dec 2026; art/make_ai.py): walking at camera (depth, zoom-looped) down **server_aisle** (racks of blinking lights), **spaceship** (white corridor, round ports onto stars), **neon_street** (rainy neon street at night) and **meadow_path**; static **desert** (dunes, half-buried cogs), **waiting_room** (the ministry's plastic chairs and queue rope), **orbital** (viewing deck onto a ring habitat), and **control_red** / **control_amber** (the control room tinted for Samaritan / The Machine). Long monologues cut to a new background every 8-15 s, themed to what James is talking about; the timeline strip rides along on top of any of them.
 - **car**: the estate car from the dash mount, right-hand drive: James in the driver's seat on screen-left, the empty passenger seat on screen-right, in one-point perspective down the cabin; crates of records in the boot against the tailgate, rear headrests folded.
 
 ## Set pieces
 - **hatch_red_l/_r**, **estate_blue_l/_r**, **van_white_l/_r**: cars side-on, driving left / right, for passing traffic on the high street.
 - **car_dash** (front): the dashboard and steering wheel across the bottom of the car shot, so James sits and drives (`carry` on both hands puts them on the wheel).
 
-- **timeline** (back): a long strip of years and story icons, 300 px per entry, slid with `move:` so entry i sits mid-frame at x = 2610 - 300 i; the reading-list cards (MY PICK) follow the six years. **counter** (front), **form_stack** (front, FORM 27B/6), **ministry_door_l/_r**, **red_triangle**, **yellow_square**: see Locations.
+- **timeline** (back): a long strip of years and story icons, 300 px per entry, slid with `move:` so entry i sits mid-frame at x = 2610 - 300 i; the reading-list cards (MY PICK) follow the six years. **counter** (front), **form_stack** (front, FORM 27B/6), **ministry_door_l/_r** (after hours) and **ministry_door_day_l/_r**, **red_triangle**, **yellow_square**: see Locations.
 - **monitor** (writable: `writing:` rows are the email), **desk_edge** (front), **game_screen**, **bath_tub** (front), **old_estate** (James's car side-on: bin bag on the front window, fingerprint powder), **broken_glass**, **hatch_counter** (front, card machine showing £500).
 
 ## Props
