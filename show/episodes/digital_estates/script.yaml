@@ -12,6 +12,11 @@
 episode: digital_estates
 title: Digital Estates
 display_title: Digital Estates
+youtube:
+  title: "Digital Estates | Rendered Rants ep01"
+  description: |
+    When James's granddad died, splitting up his estate meant four hundred vinyl records and three trips in the estate car. When his mate Tom's dad died, it meant a Steam library that vanished in four seconds, a crypto wallet behind two-factor codes sent to a cancelled phone, and the absolute, farcical, administrative nightmare of modern life.
+  tags: [digital legacy, inheritance, two-factor authentication]
 fps: 30
 audio_pad: 0.05
 pause_after: 0.2

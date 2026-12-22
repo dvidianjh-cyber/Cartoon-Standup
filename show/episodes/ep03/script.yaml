@@ -12,6 +12,11 @@
 episode: ep03
 title: Did They Get the Right Guys?
 display_title: Did They Get the Right Guys?
+youtube:
+  title: "Did They Get the Right Guys? | Rendered Rants ep03"
+  description: |
+    James's rubbish old estate car is stolen, and the police find it two miles away the same afternoon. Then the system that's meant to give it back takes over: an impound lot fifteen miles out, closed at five and all weekend, and a bill that costs him more than the thieves did.
+  tags: [stolen car, impound, police]
 fps: 30
 audio_pad: 0.05
 pause_after: 0.2
